@@ -1,0 +1,226 @@
+sector,track,Player,Squad,league,sub_role,age_num,nineties,min_pct,G_PK,Ast,recruitment_index,market_value_str,market_value_m,contract_expires,contract_alert,budget_tier,foot,value_efficiency
+FW,u23,Daniele Montevago,Modena,serie_b,Striker / Inside Fwd (#9 / PL),23.79,5.5,29,7,1,84.9,€2.50M,2.5,30/06/2029,,Accessible Buy (<=€4M),right,60.0
+FW,u23,Samed Baždar,Sint-Truiden,belgian_pro_league,Striker / Inside Fwd (#9 / PL),22.92,9.2,57,8,2,84.0,€4.50M,4.5,30/06/2030,,Premium Fee (>€4M),right,50.5
+FW,u23,José Romero,Tigre,liga_argentina,Striker / Inside Fwd (#9 / PL),22.0,8.8,19,7,2,80.3,N/A,,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,
+FW,u23,Robbie Ure,Sirius,allsvenskan,Striker / Inside Fwd (#9 / PL),21.0,14.9,50,15,2,79.3,€7.00M,7.0,30/06/2031,,Premium Fee (>€4M),right,42.8
+FW,u23,Milan Zonneveld,Sparta R.,eredivisie,Striker / Inside Fwd (#9 / PL),23.23,12.7,75,8,2,77.0,€3.00M,3.0,30/06/2029,,Accessible Buy (<=€4M),right,51.6
+FW,u23,Tahiel Jiménez,Santos Laguna,liga_mx,Striker / Inside Fwd (#9 / PL),20.94,5.2,31,6,0,76.8,€3.50M,3.5,,,Accessible Buy (<=€4M),,49.3
+FW,u23,Paulos Abraham,Hammarby,allsvenskan,Striker / Inside Fwd (#9 / PL),23.0,26.4,88,18,6,76.7,€4.00M,4.0,30/06/2031,,Accessible Buy (<=€4M),left,47.6
+FW,u23,Marcus Reed,Aalesund,eliteserien,Striker / Inside Fwd (#9 / PL),17.0,13.5,45,11,4,76.2,€8.00M,8.0,,,Premium Fee (>€4M),,39.9
+FW,u23,Marco Hoffmann,Hartberg,austrian_bundesliga,Striker / Inside Fwd (#9 / PL),23.15,14.8,92,12,1,75.8,€1.50M,1.5,,,Accessible Buy (<=€4M),,63.0
+FW,u23,Srđan Hrstić,Rheindorf Altach,austrian_bundesliga,Striker / Inside Fwd (#9 / PL),23.46,5.2,32,4,1,74.2,N/A,,,,Unvalued,,
+FW,u23,Adrian Baquerin,Valladolid,segunda_division,Striker / Inside Fwd (#9 / PL),19.83,12.2,46,10,1,73.4,N/A,,,,Unvalued,,
+FW,u23,Artem Stepanov,Utrecht,eredivisie,Striker / Inside Fwd (#9 / PL),19.39,9.0,53,7,0,73.3,€10.00M,10.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,36.6
+FW,u23,Norman Bassette,Westerlo,belgian_pro_league,Striker / Inside Fwd (#9 / PL),22.15,13.2,82,8,1,72.4,€5.00M,5.0,,,Premium Fee (>€4M),,42.4
+FW,u23,Renê Sousa,Vitória,brasileirao,Striker / Inside Fwd (#9 / PL),22.0,24.1,33,13,3,72.2,€8.00M,8.0,,,Premium Fee (>€4M),,37.8
+FW,u23,Tommaso Rubino,Carrarese,serie_b,Mobile / Creative Winger,20.14,8.6,45,6,3,71.9,€2.50M,2.5,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,50.8
+FW,u23,Josúe Vergara,Gent,belgian_pro_league,Striker / Inside Fwd (#9 / PL),19.44,10.3,64,7,0,71.7,€7.00M,7.0,30/06/2031,,Premium Fee (>€4M),right,38.7
+FW,u23,Amin Chiakha,Rosenborg,eliteserien,Striker / Inside Fwd (#9 / PL),19.0,27.6,92,18,4,71.3,€18.00M,18.0,31/12/2030,,Premium Fee (>€4M),right,31.6
+FW,u23,Dereck Moncada,Lugano,swiss_super_league,Striker / Inside Fwd (#9 / PL),19.09,8.8,49,5,2,70.9,€7.00M,7.0,,,Premium Fee (>€4M),,38.3
+FW,u23,Mikkel Ladefoged,Västerås,allsvenskan,Striker / Inside Fwd (#9 / PL),22.0,12.0,40,8,2,69.9,€4.50M,4.5,,,Premium Fee (>€4M),,42.0
+FW,u23,Winsley Boteli,Sion,swiss_super_league,Mobile / Creative Winger,20.49,10.1,56,6,4,69.7,€15.00M,15.0,30/06/2030,,Premium Fee (>€4M),right,32.0
+FW,u23,Andrin Hunziker,St. Gallen,swiss_super_league,Striker / Inside Fwd (#9 / PL),23.86,10.8,60,8,0,69.6,€2.00M,2.0,30/06/2030,,Accessible Buy (<=€4M),right,52.6
+FW,u23,Kristian Lonebu,Molde,eliteserien,Striker / Inside Fwd (#9 / PL),19.0,19.4,65,13,2,69.5,€6.00M,6.0,31/12/2030,,Premium Fee (>€4M),right,38.9
+FW,u23,Jérémy Sebas,Pau FC,ligue2,Striker / Inside Fwd (#9 / PL),23.72,5.6,37,4,2,68.5,€500k,0.5,,,Accessible Buy (<=€4M),,88.0
+FW,u23,Heine Larsen,Tromsø,eliteserien,Striker / Inside Fwd (#9 / PL),23.0,23.9,80,12,5,67.9,N/A,,,,Unvalued,,
+FW,u23,Don-Angelo Konadu,Lommel,belgian_pro_league,Striker / Inside Fwd (#9 / PL),20.67,13.1,82,7,1,67.7,€3.00M,3.0,,,Accessible Buy (<=€4M),,45.4
+FW,exp,Gift Orban,Amedspor,super_lig_turkey,Striker / Inside Fwd (#9 / PL),24.46,14.2,89,15,4,89.2,€12.00M,12.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,42.8
+FW,exp,Brynjólfur Willumsson,Groningen,eredivisie,Striker / Inside Fwd (#9 / PL),26.39,15.1,89,12,1,81.7,€3.00M,3.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,54.8
+FW,exp,Ercan Kara,Rapid Wien,austrian_bundesliga,Striker / Inside Fwd (#9 / PL),30.99,12.2,76,10,2,79.7,€1.20M,1.2,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,71.5
+FW,exp,Daniel Mosquera,Hellas Verona,serie_b,Striker / Inside Fwd (#9 / PL),27.2,12.0,63,12,0,77.9,€3.80M,3.8,,,Accessible Buy (<=€4M),,49.0
+FW,exp,Samuel Adeniran,LASK,austrian_bundesliga,Striker / Inside Fwd (#9 / PL),28.25,6.6,41,5,3,76.9,€5.00M,5.0,31/05/2028,1yr Left (2028),Premium Fee (>€4M),left,45.0
+FW,exp,Peter Christiansen,Viking,eliteserien,Striker / Inside Fwd (#9 / PL),26.0,27.5,92,19,7,76.7,€8.00M,8.0,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,40.2
+FW,exp,Rilind Nivokazi,Sion,swiss_super_league,Striker / Inside Fwd (#9 / PL),26.93,9.4,52,9,0,76.4,€2.50M,2.5,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),right,54.0
+FW,exp,Percan,Córdoba,segunda_division,Striker / Inside Fwd (#9 / PL),25.13,14.9,57,10,4,76.3,€1.50M,1.5,30/06/2030,,Accessible Buy (<=€4M),right,63.4
+FW,exp,Alexander Lind,Nordsjælland,danish_superliga,Mobile / Creative Winger,24.52,11.5,68,8,5,75.7,€4.50M,4.5,30/06/2030,,Premium Fee (>€4M),right,45.5
+FW,exp,Mohamed Lamine Diaby,Raków,ekstraklasa,Striker / Inside Fwd (#9 / PL),25.95,5.6,31,5,1,75.6,€3.00M,3.0,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),left,50.7
+FW,exp,Dawid Kurminowski,Kalamata,super_league_greece,Striker / Inside Fwd (#9 / PL),27.85,6.8,45,7,0,73.9,€400k,0.4,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),right,105.7
+FW,exp,Sebastian Grønning,Hertha BSC,2_bundesliga,Striker / Inside Fwd (#9 / PL),29.91,11.2,70,8,2,73.8,€1.00M,1.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,70.9
+FW,exp,Federico Bonazzoli,Cremonese,serie_b,Striker / Inside Fwd (#9 / PL),29.62,11.9,63,8,2,72.9,€2.50M,2.5,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),left,51.5
+FW,exp,Nardin Mulahusejnović,Vojvodina,serbian_superliga,Striker / Inside Fwd (#9 / PL),28.89,12.3,56,8,5,72.5,€1.00M,1.0,30/06/2029,,Accessible Buy (<=€4M),right,69.6
+FW,exp,Ilija Nestorovski,Slaven Belupo,croatian_hnl,Striker / Inside Fwd (#9 / PL),36.81,12.5,69,8,3,72.3,€150k,0.15,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,181.7
+FW,exp,Elias Filet,La Louvière,belgian_pro_league,Striker / Inside Fwd (#9 / PL),24.82,7.2,45,4,1,72.1,€800k,0.8,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),left,75.6
+FW,exp,Jordi Sánchez,Wisła Kraków,ekstraklasa,Striker / Inside Fwd (#9 / PL),32.14,16.9,94,13,2,71.6,€400k,0.4,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),right,102.4
+FW,exp,Christoph Lang,LASK,austrian_bundesliga,Striker / Inside Fwd (#9 / PL),24.98,8.8,55,7,0,71.4,€4.00M,4.0,31/05/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),both,44.3
+FW,exp,Janni Serra,AGF,danish_superliga,Striker / Inside Fwd (#9 / PL),28.81,5.4,32,5,0,71.4,€550k,0.55,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,87.8
+FW,exp,Dennis Eckert,Standard Liège,belgian_pro_league,Striker / Inside Fwd (#9 / PL),29.98,10.4,65,6,1,70.5,€2.50M,2.5,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),right,49.8
+FW,exp,Kerwin Vargas,Athletico–PR,brasileirao,Mobile / Creative Winger,24.0,8.0,11,5,3,70.4,€6.00M,6.0,30/06/2030,,Premium Fee (>€4M),right,39.4
+FW,exp,Mikael Ishak,Lech Poznań,ekstraklasa,Striker / Inside Fwd (#9 / PL),33.76,6.9,38,4,3,70.4,€400k,0.4,30/06/2029,,Accessible Buy (<=€4M),both,100.7
+FW,exp,Kevin Viveros,Athletico–PR,brasileirao,Striker / Inside Fwd (#9 / PL),25.0,31.1,43,17,3,70.4,€22.00M,22.0,30/06/2028,1yr Left (2028),Premium Fee (>€4M),right,30.0
+FW,exp,Nicolas Binder,Cambuur,eredivisie,Striker / Inside Fwd (#9 / PL),24.97,10.0,59,6,2,70.1,€1.00M,1.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,67.3
+FW,exp,Andre Martins,Göztepe,super_lig_turkey,Striker / Inside Fwd (#9 / PL),25.04,9.1,57,5,2,70.0,N/A,,,,Unvalued,right,
+FW,loan_u23,Franculino Djú,Trabzonspor,super_lig_turkey,Striker / Inside Fwd (#9 / PL),22.51,4.7,29,4,2,78.2,€22.00M,22.0,30/06/2030,,Loan Structure,left,33.4
+FW,loan_u23,John Kennedy,Fluminense,brasileirao,Striker / Inside Fwd (#9 / PL),23.0,12.5,17,9,1,74.3,€12.00M,12.0,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,35.7
+FW,loan_u23,Aaron Bibout,Genk,belgian_pro_league,Striker / Inside Fwd (#9 / PL),22.33,5.0,31,4,0,70.8,€4.50M,4.5,30/06/2030,,Loan Structure,right,42.6
+FW,loan_u23,Armando González,Olympiacos,super_league_greece,Striker / Inside Fwd (#9 / PL),23.7,5.0,33,4,0,65.2,€10.00M,10.0,30/06/2031,,Loan Structure,right,32.5
+FW,loan_u23,Belmin Beganovic,Sturm Graz,austrian_bundesliga,Striker / Inside Fwd (#9 / PL),22.31,2.5,16,2,0,63.5,€800k,0.8,30/06/2028,1yr Left (2028),Loan Structure,left,66.5
+FW,loan_u23,Kevin Kelsy,Rangers,scottish_premiership,Striker / Inside Fwd (#9 / PL),22.43,7.7,37,5,0,62.6,€9.00M,9.0,30/06/2030,,Loan Structure,left,32.0
+FW,loan_u23,Mateo Biondic,Union SG,belgian_pro_league,Mobile / Creative Winger,23.44,5.7,36,2,4,61.4,€7.00M,7.0,30/06/2030,,Loan Structure,right,33.2
+FW,loan_u23,Prince Kwabena Adu,Viktoria Plzeň,czech_first_league,Striker / Inside Fwd (#9 / PL),23.27,7.8,43,3,1,57.2,€3.00M,3.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,38.4
+FW,loan_u23,Néiser Villarreal,Cruzeiro,brasileirao,Striker / Inside Fwd (#9 / PL),20.0,8.4,12,3,1,55.6,€4.00M,4.0,31/12/2030,,Loan Structure,right,34.5
+FW,loan_u23,Stanley Iheanacho,Midtjylland,danish_superliga,Striker / Inside Fwd (#9 / PL),21.62,6.7,39,3,1,52.7,€1.00M,1.0,31/12/2030,,Loan Structure,right,50.6
+FW,loan_u23,Erik Kojzek,Partizan,serbian_superliga,Striker / Inside Fwd (#9 / PL),21.0,7.9,36,3,2,52.3,€2.20M,2.2,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,38.4
+FW,loan_u23,Thiago Borbas,Atlético Mineiro,brasileirao,Mobile / Creative Winger,23.0,5.0,7,2,1,52.2,€3.50M,3.5,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,33.5
+FW,loan_u23,Exequiel Zeballos,Boca Juniors,liga_argentina,Mobile / Creative Winger,23.0,5.1,11,1,3,51.7,€6.50M,6.5,30/06/2030,,Loan Structure,right,28.4
+FW,loan_u23,Rayane Bounida,Ajax,eredivisie,Mobile / Creative Winger,20.83,3.6,21,2,0,50.8,€8.00M,8.0,30/06/2028,1yr Left (2028),Loan Structure,right,26.6
+FW,loan_u23,Vitor Roque,Palmeiras,brasileirao,Mobile / Creative Winger,20.0,13.2,18,3,1,49.3,€32.00M,32.0,31/12/2029,,Loan Structure,right,19.7
+FW,loan_u23,Marcos Leonardo,Ajax,eredivisie,Striker / Inside Fwd (#9 / PL),23.67,3.3,19,1,0,49.2,€15.00M,15.0,30/06/2031,,Loan Structure,right,22.6
+FW,loan_u23,Leonel Flores,Boca Juniors,liga_argentina,Mobile / Creative Winger,18.0,12.1,25,3,2,40.3,€17.00M,17.0,31/12/2029,,Loan Structure,right,18.0
+FW,loan_u23,Viktor Dadason,FC Copenhagen,danish_superliga,Striker / Inside Fwd (#9 / PL),18.51,5.5,32,1,0,36.4,€4.50M,4.5,30/06/2031,,Loan Structure,right,21.9
+FW,loan_u23,Szymon Włodarczyk,Sturm Graz,austrian_bundesliga,Striker / Inside Fwd (#9 / PL),23.99,3.1,19,1,0,36.4,€500k,0.5,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,46.8
+FW,loan_u23,Franculino Djú,Midtjylland,danish_superliga,Striker / Inside Fwd (#9 / PL),22.51,3.0,18,1,0,35.2,€22.00M,22.0,30/06/2030,,Loan Structure,left,15.0
+FW,loan_u23,Gui Negão,Corinthians,brasileirao,Striker / Inside Fwd (#9 / PL),18.0,4.0,6,1,0,32.9,€5.00M,5.0,30/06/2030,,Loan Structure,right,19.3
+FW,loan_u23,Bruninho,RB Bragantino,brasileirao,Striker / Inside Fwd (#9 / PL),19.5,3.7,5,0,0,32.8,€7.00M,7.0,30/06/2029,,Loan Structure,left,17.7
+FW,loan_u23,Garang Kuol,Sparta Prague,czech_first_league,Mobile / Creative Winger,22.3,7.5,42,1,0,31.7,€1.00M,1.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,30.4
+FW,loan_u23,Cristian Olivera,Bahia,brasileirao,Mobile / Creative Winger,23.0,22.2,31,2,2,31.6,€5.00M,5.0,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,18.5
+FW,loan_u23,Tobias Elshout Van Den,Feyenoord,eredivisie,Mobile / Creative Winger,19.91,2.6,15,0,0,31.5,N/A,,,,Loan Structure,,
+MF,u23,Bo Hegland,Djurgården,allsvenskan,Creative / Wide (#10),21.0,27.8,93,11,17,81.7,€11.00M,11.0,31/12/2029,,Premium Fee (>€4M),right,39.9
+MF,u23,Victor Lind,Hammarby,allsvenskan,Box-to-Box (#8 / MC),22.0,26.3,88,9,13,81.0,€8.00M,8.0,31/12/2029,,Premium Fee (>€4M),right,42.4
+MF,u23,Yusuf Demir,Rapid Wien,austrian_bundesliga,Box-to-Box (#8 / MC),23.58,15.0,94,4,6,80.4,€8.00M,8.0,30/06/2031,,Premium Fee (>€4M),left,42.1
+MF,u23,Irakli Yegoian,Excelsior,eredivisie,Box-to-Box (#8 / MC),22.79,15.5,91,3,7,79.3,€3.50M,3.5,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),right,51.0
+MF,u23,Thom van Bergen,Groningen,eredivisie,Box-to-Box (#8 / MC),22.99,16.8,99,12,5,77.9,€9.00M,9.0,30/06/2028,1yr Left (2028),Premium Fee (>€4M),right,39.8
+MF,u23,Sondre Ørjasæter,Twente,eredivisie,Creative / Wide (#10),23.09,11.7,69,3,9,77.1,€18.00M,18.0,30/06/2030,,Premium Fee (>€4M),right,34.2
+MF,u23,Dylan Aquino,Lanús,liga_argentina,Box-to-Box (#8 / MC),20.0,9.2,19,6,2,76.2,€6.00M,6.0,30/06/2030,,Premium Fee (>€4M),right,42.7
+MF,u23,João Cruz,Athletico–PR,brasileirao,Creative / Wide (#10),19.0,15.8,22,2,7,75.2,€9.00M,9.0,31/12/2028,1yr Left (2028),Premium Fee (>€4M),right,38.4
+MF,u23,Tiago Andrade,Moreirense,liga_portugal,Box-to-Box (#8 / MC),21.2,9.1,57,3,3,75.0,N/A,,,,Unvalued,,
+MF,u23,Jakob Breum,Saint-Étienne,ligue2,Creative / Wide (#10),23.12,11.0,73,3,6,74.8,€8.00M,8.0,30/06/2030,,Premium Fee (>€4M),right,39.2
+MF,u23,Daouda Weidmann,Twente,eredivisie,Box-to-Box (#8 / MC),23.66,12.1,71,5,2,74.4,€10.00M,10.0,30/06/2030,,Premium Fee (>€4M),right,37.1
+MF,u23,Nicolas Schelotto,Gimnasia–LP,liga_argentina,Box-to-Box (#8 / MC),19.0,16.6,35,3,4,73.7,N/A,,,,Unvalued,,
+MF,u23,Rafik el Arguioui,Cambuur,eredivisie,Creative / Wide (#10),21.42,16.3,96,8,4,73.5,€3.00M,3.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,49.3
+MF,u23,Oskar Spiten-Nysæter,Molde,eliteserien,Creative / Wide (#10),18.0,11.8,39,8,3,73.5,€9.00M,9.0,31/12/2031,,Premium Fee (>€4M),right,37.5
+MF,u23,Mads Hansen,Brommapojkarna,allsvenskan,Creative / Wide (#10),23.0,25.2,84,8,7,73.1,€1.00M,1.0,31/12/2028,1yr Left (2028),Accessible Buy (<=€4M),left,70.2
+MF,u23,Souleymane Keita,USL Dunkerque,ligue2,Creative / Wide (#10),21.02,8.2,55,4,5,72.6,€800k,0.8,30/06/2029,,Accessible Buy (<=€4M),both,76.1
+MF,u23,Paul Hennrich,Heidenheim,2_bundesliga,Creative / Wide (#10),21.82,8.7,54,2,5,72.4,€1.80M,1.8,30/06/2030,,Accessible Buy (<=€4M),left,56.6
+MF,u23,Víctor Fernández,Valladolid,segunda_division,Box-to-Box (#8 / MC),19.15,12.9,49,2,7,72.2,€1.20M,1.2,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,64.8
+MF,u23,David Zalazar,Banfield,liga_argentina,Creative / Wide (#10),23.0,16.3,34,2,5,71.7,€550k,0.55,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,88.2
+MF,u23,Isaac Babadi,Sparta R.,eredivisie,Creative / Wide (#10),21.74,7.7,45,2,3,71.5,€3.00M,3.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,47.9
+MF,u23,Yaser Asprilla,Girona,segunda_division,Creative / Wide (#10),23.12,10.0,38,6,2,71.1,N/A,,,,Unvalued,,
+MF,u23,Antonio Cordero,Cádiz,segunda_division,Creative / Wide (#10),20.13,16.3,62,5,5,71.0,€2.50M,2.5,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,50.2
+MF,u23,Levi Smans,Heerenveen,eredivisie,Creative / Wide (#10),22.77,10.5,62,1,6,70.6,€4.00M,4.0,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),right,43.8
+MF,u23,Ilyes Hamache,Cambuur,eredivisie,Creative / Wide (#10),23.89,14.2,84,7,4,70.0,€2.50M,2.5,30/06/2029,,Accessible Buy (<=€4M),right,49.5
+MF,u23,David van der Werff,Groningen,eredivisie,Creative / Wide (#10),22.34,11.0,65,2,3,69.3,€6.00M,6.0,30/06/2030,,Premium Fee (>€4M),right,38.8
+MF,exp,Zlatko Tripić,Viking,eliteserien,Creative / Wide (#10),33.0,25.4,85,5,24,95.2,€900k,0.9,31/12/2028,1yr Left (2028),Accessible Buy (<=€4M),both,95.2
+MF,exp,Kevin Zenon,Atlas,liga_mx,Creative / Wide (#10),25.42,6.4,38,2,5,85.7,€5.00M,5.0,30/06/2030,,Premium Fee (>€4M),left,50.2
+MF,exp,Emil Frederiksen,Istra 1961,croatian_hnl,Creative / Wide (#10),26.32,16.5,92,10,6,80.2,€3.50M,3.5,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),left,51.5
+MF,exp,Younes Taha El Idrissi,Twente,eredivisie,Creative / Wide (#10),24.1,12.3,72,3,5,79.9,€8.00M,8.0,30/06/2029,,Premium Fee (>€4M),left,41.9
+MF,exp,Ylyas Chouaref,Sion,swiss_super_league,Box-to-Box (#8 / MC),26.05,12.8,71,3,6,79.3,N/A,,,,Unvalued,,
+MF,exp,Donat Rrudhani,Sion,swiss_super_league,Creative / Wide (#10),27.67,12.0,67,4,4,77.7,€1.20M,1.2,30/06/2029,,Accessible Buy (<=€4M),left,69.8
+MF,exp,Josip Brekalo,Hertha BSC,2_bundesliga,Creative / Wide (#10),28.53,15.8,99,6,8,77.5,€5.00M,5.0,30/06/2028,1yr Left (2028),Premium Fee (>€4M),right,45.4
+MF,exp,Dennis Johnsen,Palermo,serie_b,Creative / Wide (#10),28.87,15.9,84,13,7,77.5,€5.00M,5.0,30/06/2029,,Premium Fee (>€4M),right,45.4
+MF,exp,Joshua McPake,Hearts,scottish_premiership,Box-to-Box (#8 / MC),25.34,14.9,71,5,8,77.4,€4.00M,4.0,31/05/2029,,Accessible Buy (<=€4M),right,48.0
+MF,exp,Pablo Rodríguez,Lech Poznań,ekstraklasa,Box-to-Box (#8 / MC),25.41,11.4,63,6,8,77.0,€5.00M,5.0,30/06/2029,,Premium Fee (>€4M),right,45.1
+MF,exp,Lorenzo Insigne,Sampdoria,serie_b,Creative / Wide (#10),35.58,6.7,35,4,3,76.9,€1.40M,1.4,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),right,65.4
+MF,exp,Juan Brunetta,UANL,liga_mx,Creative / Wide (#10),29.64,15.4,91,8,4,76.4,€8.50M,8.5,30/06/2029,,Premium Fee (>€4M),right,39.5
+MF,exp,Téji Savanier,Metz,ligue2,Box-to-Box (#8 / MC),35.03,10.5,70,3,4,76.3,€900k,0.9,,,Accessible Buy (<=€4M),,76.3
+MF,exp,Berkan Kutlu,Kocaelispor,super_lig_turkey,Box-to-Box (#8 / MC),28.93,15.1,94,4,4,76.1,€4.00M,4.0,,,Accessible Buy (<=€4M),,47.2
+MF,exp,Yoann Cathline,Utrecht,eredivisie,Creative / Wide (#10),24.45,13.9,82,6,3,76.1,€6.00M,6.0,,,Premium Fee (>€4M),,42.6
+MF,exp,Zymer Bytyqi,Kristiansund,eliteserien,Creative / Wide (#10),29.0,8.7,29,2,8,76.0,€1.00M,1.0,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,73.0
+MF,exp,Fabian Reese,Wolfsburg,2_bundesliga,Creative / Wide (#10),29.09,15.3,96,6,7,75.8,€6.00M,6.0,30/06/2030,,Premium Fee (>€4M),right,42.5
+MF,exp,Pity Martínez,Tigre,liga_argentina,Box-to-Box (#8 / MC),32.0,8.2,17,3,2,75.7,€400k,0.4,,,Accessible Buy (<=€4M),,108.3
+MF,exp,Israel Suero,Castellón,segunda_division,Creative / Wide (#10),32.72,11.2,43,7,3,75.6,€400k,0.4,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,108.2
+MF,exp,Jearl Margaritha,Beveren,belgian_pro_league,Creative / Wide (#10),26.73,10.9,68,5,3,75.5,€2.50M,2.5,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),right,53.4
+MF,exp,Mathias Christensen,Aalesund,eliteserien,Creative / Wide (#10),24.0,27.0,90,9,8,75.1,€2.50M,2.5,,,Accessible Buy (<=€4M),,53.1
+MF,exp,Ryan Merlen,Sint-Truiden,belgian_pro_league,Creative / Wide (#10),24.64,9.7,61,4,5,75.0,€2.50M,2.5,30/06/2029,,Accessible Buy (<=€4M),right,53.0
+MF,exp,Tiago Araújo,Gent,belgian_pro_league,Box-to-Box (#8 / MC),25.77,15.4,96,3,7,74.4,€6.00M,6.0,30/06/2028,1yr Left (2028),Premium Fee (>€4M),left,41.7
+MF,exp,Jaminton Campaz,Rosario Central,liga_argentina,Creative / Wide (#10),25.0,20.1,42,4,5,74.4,€5.50M,5.5,,,Premium Fee (>€4M),,42.6
+MF,exp,Marvin Wanitzek,Karlsruher,2_bundesliga,Creative / Wide (#10),33.65,16.0,100,3,8,73.8,€800k,0.8,30/06/2029,,Accessible Buy (<=€4M),right,77.3
+MF,loan_u23,Claudio Echeverri,Benfica,liga_portugal,Creative / Wide (#10),21.0,5.5,34,3,4,83.6,€18.00M,18.0,,,Loan Structure,,37.0
+MF,loan_u23,Esmir Bajraktarevic,PSV,eredivisie,Creative / Wide (#10),21.81,7.6,45,1,5,75.3,N/A,,,,Loan Structure,,
+MF,loan_u23,Keny Arroyo,Cruzeiro,brasileirao,Creative / Wide (#10),19.0,19.6,27,4,7,73.1,€14.00M,14.0,31/12/2029,,Loan Structure,left,34.0
+MF,loan_u23,Adam Huram,Hajduk Split,croatian_hnl,Box-to-Box (#8 / MC),17.81,6.0,33,2,3,72.7,€1.50M,1.5,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,60.4
+MF,loan_u23,Mamadou Diakhon,Club Brugge,belgian_pro_league,Box-to-Box (#8 / MC),21.28,4.9,31,1,2,72.6,€5.00M,5.0,30/06/2029,,Loan Structure,right,42.5
+MF,loan_u23,Daniel Rodriguez,Dinamo Zagreb,croatian_hnl,Creative / Wide (#10),21.4,5.5,31,2,3,71.4,€2.50M,2.5,30/06/2030,,Loan Structure,left,50.5
+MF,loan_u23,Miguel Terceros,Santos,brasileirao,Box-to-Box (#8 / MC),21.0,5.4,7,1,2,70.7,€4.00M,4.0,31/05/2029,,Loan Structure,left,43.8
+MF,loan_u23,Kaio César,Corinthians,brasileirao,Box-to-Box (#8 / MC),21.0,18.4,26,9,2,70.3,€9.00M,9.0,,,Loan Structure,,35.9
+MF,loan_u23,Darío Osorio,Midtjylland,danish_superliga,Box-to-Box (#8 / MC),22.94,5.0,29,1,2,69.4,€20.00M,20.0,,,Loan Structure,,30.1
+MF,loan_u23,Félix Lemaréchal,Club Brugge,belgian_pro_league,Box-to-Box (#8 / MC),23.4,6.5,41,2,1,68.7,€8.00M,8.0,30/06/2029,,Loan Structure,right,36.0
+MF,loan_u23,Bahereba Guirassy,Young Boys,swiss_super_league,Creative / Wide (#10),20.34,5.5,31,2,2,68.6,€7.00M,7.0,,,Loan Structure,,37.1
+MF,loan_u23,Ramon Rique,Vasco da Gama,brasileirao,Box-to-Box (#8 / MC),18.0,2.7,4,1,2,67.9,€5.00M,5.0,31/12/2029,,Loan Structure,right,39.8
+MF,loan_u23,Luis Guilherme,Sporting CP,liga_portugal,Creative / Wide (#10),20.89,7.2,45,3,1,67.6,€15.00M,15.0,30/06/2030,,Loan Structure,left,31.0
+MF,loan_u23,Óscar Perea,América,liga_mx,Creative / Wide (#10),21.26,6.5,38,3,2,67.3,€4.00M,4.0,30/06/2031,,Loan Structure,right,41.7
+MF,loan_u23,Rokas Pukstas,Hajduk Split,croatian_hnl,Box-to-Box (#8 / MC),22.35,3.0,17,2,1,66.9,€5.00M,5.0,30/06/2031,,Loan Structure,right,39.2
+MF,loan_u23,Abdellah Ouazane,Ajax,eredivisie,Box-to-Box (#8 / MC),17.96,5.5,32,2,1,66.5,€20.00M,20.0,30/06/2028,1yr Left (2028),Loan Structure,right,28.9
+MF,loan_u23,Jan Virgili,Club Brugge,belgian_pro_league,Creative / Wide (#10),20.44,6.9,43,2,2,65.5,€15.00M,15.0,30/06/2031,,Loan Structure,right,30.1
+MF,loan_u23,Weslley Patati,AZ Alkmaar,eredivisie,Box-to-Box (#8 / MC),23.25,5.9,35,1,1,65.4,€4.50M,4.5,30/06/2030,,Loan Structure,left,39.3
+MF,loan_u23,Wallace,RB Bragantino,brasileirao,Box-to-Box (#8 / MC),20.33,24.6,34,5,5,64.9,€6.00M,6.0,31/08/2031,,Loan Structure,right,36.4
+MF,loan_u23,Alan Minda,Atlético Mineiro,brasileirao,Creative / Wide (#10),22.0,9.6,13,2,3,64.7,€6.00M,6.0,31/12/2030,,Loan Structure,right,36.2
+MF,loan_u23,Kristiyan Balov,Red Star,serbian_superliga,Creative / Wide (#10),20.44,2.7,12,1,1,64.5,€1.50M,1.5,30/06/2030,,Loan Structure,right,53.6
+MF,loan_u23,Denzel De Roeve,Union SG,belgian_pro_league,Box-to-Box (#8 / MC),22.39,5.0,31,2,1,63.8,€3.50M,3.5,30/06/2031,,Loan Structure,right,41.0
+MF,loan_u23,Abbosbek Fayzullayev,Başakşehir,super_lig_turkey,Box-to-Box (#8 / MC),23.25,3.8,24,1,1,63.7,N/A,,,,Loan Structure,,
+MF,loan_u23,Andrés Gómez,Vasco da Gama,brasileirao,Creative / Wide (#10),23.0,28.7,40,5,4,63.5,€15.00M,15.0,,,Loan Structure,,29.1
+MF,loan_u23,Valdemar Andreasen,AZ Alkmaar,eredivisie,Box-to-Box (#8 / MC),21.93,4.4,26,0,2,63.2,€6.00M,6.0,30/06/2031,,Loan Structure,right,35.4
+DF,u23,Petar Sukacev,Vojvodina,serbian_superliga,Full-Back / WB (DD/DE),21.35,16.0,73,3,1,71.8,€2.00M,2.0,30/06/2029,,Accessible Buy (<=€4M),left,54.3
+DF,u23,Alexandro Maidana,Talleres–C,liga_argentina,Full-Back / WB (DD/DE),20.0,13.1,28,4,0,71.3,€3.00M,3.0,31/12/2029,,Accessible Buy (<=€4M),left,47.8
+DF,u23,Neil Glossoa,Artis Brno,czech_first_league,Full-Back / WB (DD/DE),22.31,13.4,74,2,4,71.1,€1.30M,1.3,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,62.0
+DF,u23,Max Scholze,Estrela,liga_portugal,Center-Back (DC),21.67,9.5,59,1,1,70.1,€3.00M,3.0,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),right,47.0
+DF,u23,Kévin Pedro,Saint-Étienne,ligue2,Center-Back (DC),20.86,14.5,97,2,0,70.0,€12.00M,12.0,30/06/2030,,Premium Fee (>€4M),right,33.6
+DF,u23,Lushendry Martes,Sparta R.,eredivisie,Center-Back (DC),18.66,13.2,78,2,0,69.4,€6.00M,6.0,30/06/2030,,Premium Fee (>€4M),right,38.9
+DF,u23,Valentín Pezzolesi,Las Palmas,segunda_division,Full-Back / WB (DD/DE),19.71,16.9,64,3,2,68.9,€10.00M,10.0,30/06/2029,,Premium Fee (>€4M),right,34.4
+DF,u23,Ruben Dantas Fernandes,Luzern,swiss_super_league,Full-Back / WB (DD/DE),23.62,14.3,79,3,1,68.5,€1.00M,1.0,30/06/2029,,Accessible Buy (<=€4M),left,65.8
+DF,u23,James Ndjeungoue,Kortrijk,belgian_pro_league,Center-Back (DC),23.75,10.3,64,1,0,68.2,€1.00M,1.0,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),left,65.5
+DF,u23,Adem Arous,Kasımpaşa,super_lig_turkey,Center-Back (DC),22.46,11.0,69,2,1,68.2,€4.00M,4.0,,,Accessible Buy (<=€4M),,42.3
+DF,u23,Emmanuel Kakou,Cercle Brugge,belgian_pro_league,Center-Back (DC),21.51,8.5,53,1,0,68.1,€2.00M,2.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,51.5
+DF,u23,Rockson Yeboah,Göteborg,allsvenskan,Center-Back (DC),21.0,13.3,44,2,1,68.0,€3.00M,3.0,30/06/2031,,Accessible Buy (<=€4M),right,45.6
+DF,u23,Ludvig Svanberg,Mjällby,allsvenskan,Center-Back (DC),23.0,5.4,18,1,0,67.8,€400k,0.4,31/12/2029,,Accessible Buy (<=€4M),left,97.0
+DF,u23,Théo Magnin,Red Star,ligue2,Center-Back (DC),23.4,11.4,76,1,2,67.8,€1.50M,1.5,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),right,56.3
+DF,u23,Morgan Costarelli,Cambuur,eredivisie,Full-Back / WB (DD/DE),21.68,14.3,84,2,3,67.7,€1.30M,1.3,30/06/2029,,Accessible Buy (<=€4M),left,59.1
+DF,u23,Selmin Hodza,Zürich,swiss_super_league,Full-Back / WB (DD/DE),23.61,8.5,47,1,3,67.1,€750k,0.75,30/06/2031,,Accessible Buy (<=€4M),right,72.2
+DF,u23,Fabian Rossdorfer,Ried,austrian_bundesliga,Center-Back (DC),21.15,8.1,51,1,2,67.0,€600k,0.6,30/06/2030,,Accessible Buy (<=€4M),right,79.3
+DF,u23,Santiago Daniele,Banfield,liga_argentina,Center-Back (DC),20.0,14.3,30,1,1,66.8,€1.50M,1.5,31/12/2028,1yr Left (2028),Accessible Buy (<=€4M),right,55.5
+DF,u23,Nehemiah Fernandez,Nancy,ligue2,Center-Back (DC),22.06,13.7,91,3,0,66.6,€2.50M,2.5,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),right,47.1
+DF,u23,Mateo Del Blanco,Unión,liga_argentina,Full-Back / WB (DD/DE),22.0,15.5,33,2,1,66.3,€4.00M,4.0,30/06/2031,,Accessible Buy (<=€4M),left,41.1
+DF,u23,Ousmane Toure,Start,eliteserien,Full-Back / WB (DD/DE),22.0,18.9,63,3,0,66.2,€900k,0.9,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,66.2
+DF,u23,Yoni Gomis,Beveren,belgian_pro_league,Center-Back (DC),21.27,8.8,55,1,0,66.0,€2.00M,2.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,49.9
+DF,u23,Matteo Kitz,RZ Pellets WAC,austrian_bundesliga,Center-Back (DC),19.95,11.1,69,2,0,66.0,€500k,0.5,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),right,84.8
+DF,u23,Thiago Silvero,Vélez Sarsfield,liga_argentina,Center-Back (DC),19.0,17.3,36,2,1,66.0,€7.00M,7.0,31/12/2029,,Premium Fee (>€4M),right,35.7
+DF,u23,Kevin Jappert,Barracas Central,liga_argentina,Center-Back (DC),21.0,16.3,34,1,1,65.9,€3.20M,3.2,,,Accessible Buy (<=€4M),right,43.4
+DF,exp,Alexander Hack,Zürich,swiss_super_league,Center-Back (DC),33.32,8.5,47,1,1,79.6,€300k,0.3,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),left,132.2
+DF,exp,Henrik Heggheim,Viking,eliteserien,Center-Back (DC),24.0,23.9,80,10,4,78.4,€2.80M,2.8,31/12/2028,1yr Left (2028),Accessible Buy (<=€4M),right,53.6
+DF,exp,Deyovaisio Zeefuik,Hertha BSC,2_bundesliga,Center-Back (DC),28.81,9.6,60,3,1,76.9,€1.00M,1.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,73.8
+DF,exp,Igor Marques,Mirassol,brasileirao,Full-Back / WB (DD/DE),27.0,31.1,43,4,6,75.9,€5.00M,5.0,10/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,44.4
+DF,exp,Marco Rente,Groningen,eredivisie,Center-Back (DC),29.85,6.6,39,2,2,72.6,€1.30M,1.3,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,63.3
+DF,exp,Julien Boyer,US Boulogne,ligue2,Full-Back / WB (DD/DE),28.73,12.7,85,4,2,72.2,€600k,0.6,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,85.4
+DF,exp,Ivan Miličević,Horsens,danish_superliga,Full-Back / WB (DD/DE),28.46,8.2,48,2,1,71.5,€350k,0.35,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,109.5
+DF,exp,Oscar Sanz,Sabadell,segunda_division,Center-Back (DC),26.82,16.0,61,2,0,71.4,€700k,0.7,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),right,79.1
+DF,exp,Hannes Delcroix,Lugano,swiss_super_league,Full-Back / WB (DD/DE),27.84,7.6,42,3,2,71.2,€2.30M,2.3,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),left,51.6
+DF,exp,Marcus Mathisen,St Pauli,2_bundesliga,Center-Back (DC),30.84,8.3,52,1,0,70.9,€800k,0.8,,,Accessible Buy (<=€4M),right,74.3
+DF,exp,Guillermo Rosas,Sporting Gijón,segunda_division,Full-Back / WB (DD/DE),26.63,17.8,68,3,1,70.9,€2.40M,2.4,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),right,50.7
+DF,exp,Yannick Oberleitner,Grazer AK,austrian_bundesliga,Center-Back (DC),24.6,11.6,72,1,2,70.7,€500k,0.5,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,90.9
+DF,exp,Christian Pastina,Padova,serie_b,Center-Back (DC),25.88,11.2,59,2,0,69.9,€600k,0.6,30/06/2029,,Accessible Buy (<=€4M),left,82.7
+DF,exp,Wilhelm Vorsager,Austria Wien,austrian_bundesliga,Center-Back (DC),29.51,6.0,38,1,0,69.6,€500k,0.5,30/06/2029,,Accessible Buy (<=€4M),right,89.4
+DF,exp,Rein Van Helden,Antwerp,belgian_pro_league,Center-Back (DC),24.44,9.4,59,2,0,69.6,€3.00M,3.0,30/06/2030,,Accessible Buy (<=€4M),right,46.7
+DF,exp,Philipp Pomer,Ried,austrian_bundesliga,Full-Back / WB (DD/DE),29.39,9.5,59,3,3,69.5,€500k,0.5,30/06/2029,,Accessible Buy (<=€4M),left,89.3
+DF,exp,Lindrit Kamberi,Zürich,swiss_super_league,Center-Back (DC),27.24,17.0,94,2,0,69.5,€850k,0.85,30/06/2028,1yr Left (2028),Accessible Buy (<=€4M),right,71.1
+DF,exp,Fabio Fehr,Thun,swiss_super_league,Full-Back / WB (DD/DE),26.96,13.0,72,2,3,69.3,€1.80M,1.8,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,54.2
+DF,exp,Donovan Pines,Grazer AK,austrian_bundesliga,Center-Back (DC),28.82,9.5,59,2,0,69.0,€400k,0.4,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),,98.7
+DF,exp,John Donald,Mallorca,segunda_division,Center-Back (DC),26.34,6.2,24,1,0,68.9,€800k,0.8,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,72.2
+DF,exp,Rodrigo Moledo,Coritiba,brasileirao,Center-Back (DC),38.0,5.8,8,3,0,68.6,€50k,0.05,,,Accessible Buy (<=€4M),right,227.9
+DF,exp,Fernando Alarcón,Instituto,liga_argentina,Center-Back (DC),31.0,25.6,54,3,0,68.6,€1.30M,1.3,31/12/2026,,Accessible Buy (<=€4M),right,59.9
+DF,exp,Eneko Aguilar,Sabadell,segunda_division,Full-Back / WB (DD/DE),26.7,5.3,20,1,0,68.5,€300k,0.3,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,113.8
+DF,exp,Maximiliano Villa,Atlé Tucumán,liga_argentina,Full-Back / WB (DD/DE),28.0,15.4,32,2,1,68.2,€325k,0.32,31/12/2028,1yr Left (2028),Accessible Buy (<=€4M),right,108.5
+DF,exp,Alejo Osella,Ind. Rivadavia,liga_argentina,Center-Back (DC),25.0,17.1,36,4,0,68.2,€1.00M,1.0,31/12/2026,,Accessible Buy (<=€4M),right,65.5
+DF,loan_u23,Štěpán Chaloupek,Slavia Prague,czech_first_league,Center-Back (DC),23.82,6.9,38,2,1,81.2,€10.00M,10.0,30/06/2030,,Loan Structure,right,40.5
+DF,loan_u23,Cuiabano,Vasco da Gama,brasileirao,Full-Back / WB (DD/DE),22.0,22.7,31,2,3,75.5,€13.00M,13.0,30/06/2029,,Loan Structure,left,35.7
+DF,loan_u23,Caumenan N'Guessan,Slavia Prague,czech_first_league,Center-Back (DC),23.33,7.3,41,2,1,74.0,N/A,,,,Loan Structure,,
+DF,loan_u23,Kauã Moraes,Cruzeiro,brasileirao,Full-Back / WB (DD/DE),19.0,6.4,9,2,1,72.1,€3.00M,3.0,31/08/2030,,Loan Structure,right,48.3
+DF,loan_u23,Facundo Herrera,Boca Juniors,liga_argentina,Center-Back (DC),19.0,5.8,12,1,0,70.4,€14.00M,14.0,31/12/2028,1yr Left (2028),Loan Structure,right,32.8
+DF,loan_u23,Iván Román,Atlético Mineiro,brasileirao,Center-Back (DC),19.0,4.9,7,1,0,66.0,€1.50M,1.5,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,54.8
+DF,loan_u23,Gustavo Martins Santos,Grêmio,brasileirao,Center-Back (DC),23.0,23.8,33,4,2,65.8,N/A,,,,Loan Structure,,
+DF,loan_u23,Leandro Morgalla,RB Salzburg,austrian_bundesliga,Center-Back (DC),22.3,5.6,35,1,0,64.5,€3.00M,3.0,30/06/2028,1yr Left (2028),Loan Structure,right,43.2
+DF,loan_u23,Agustín Giay,Palmeiras,brasileirao,Full-Back / WB (DD/DE),22.0,21.3,30,3,1,62.2,€14.00M,14.0,31/12/2030,,Loan Structure,right,28.9
+DF,loan_u23,Lautaro Rivero,River Plate,liga_argentina,Center-Back (DC),22.0,17.6,37,2,0,61.7,€6.00M,6.0,31/12/2029,,Loan Structure,left,34.6
+DF,loan_u23,Mikuláš Konečný,Slavia Prague,czech_first_league,Center-Back (DC),20.58,7.1,39,1,0,61.2,€3.50M,3.5,30/06/2031,,Loan Structure,right,39.3
+DF,loan_u23,Nohim Chibani,Union SG,belgian_pro_league,Center-Back (DC),23.24,4.8,30,0,0,60.9,€2.00M,2.0,30/06/2030,,Loan Structure,right,46.1
+DF,loan_u23,Gonzalo Escudero,Racing Club,liga_argentina,Center-Back (DC),18.0,9.0,19,1,0,60.7,€3.50M,3.5,31/12/2029,,Loan Structure,left,39.0
+DF,loan_u23,Martim Fernandes,Porto,liga_portugal,Full-Back / WB (DD/DE),20.95,5.4,34,1,0,60.5,€12.00M,12.0,30/06/2030,,Loan Structure,right,29.0
+DF,loan_u23,Román Gómez,Bahia,brasileirao,Center-Back (DC),21.0,15.5,21,1,0,58.2,€2.50M,2.5,31/12/2030,,Loan Structure,right,41.1
+DF,loan_u23,Dylan Gorosito,Boca Juniors,liga_argentina,Center-Back (DC),19.0,5.6,12,0,2,56.4,€3.50M,3.5,31/12/2030,,Loan Structure,right,36.2
+DF,loan_u23,Ignacio Rodríguez,Racing Club,liga_argentina,Full-Back / WB (DD/DE),23.0,14.3,30,1,0,55.7,€1.70M,1.7,31/12/2028,1yr Left (2028),Loan Structure,left,44.4
+DF,loan_u23,Viery,Grêmio,brasileirao,Center-Back (DC),21.0,13.0,18,1,0,55.4,€12.00M,12.0,30/06/2031,,Loan Structure,left,26.6
+DF,loan_u23,Rogelio González,Cruz Azul,liga_mx,Full-Back / WB (DD/DE),21.9,4.3,25,1,0,55.1,€100k,0.1,,,Loan Structure,,183.0
+DF,loan_u23,Sebastian Santos,Pachuca,liga_mx,Center-Back (DC),23.95,3.0,18,0,0,52.1,€1.20M,1.2,,,Loan Structure,right,46.8
+DF,loan_u23,Diego Caito,Grêmio,brasileirao,Full-Back / WB (DD/DE),21.0,9.7,13,1,0,51.9,€2.00M,2.0,,,Loan Structure,right,39.3
+DF,loan_u23,Jefté,Palmeiras,brasileirao,Full-Back / WB (DD/DE),22.0,2.7,4,0,1,51.2,€3.50M,3.5,31/07/2030,,Loan Structure,left,32.9
+DF,loan_u23,Ousmane Diao,Midtjylland,danish_superliga,Center-Back (DC),22.57,6.6,39,0,1,51.2,€8.00M,8.0,30/06/2029,,Loan Structure,right,26.8
+DF,loan_u23,Caue,RB Bragantino,brasileirao,Center-Back (DC),19.0,3.0,4,0,0,51.1,N/A,,,,Loan Structure,,
+DF,loan_u23,Jorge Berlanga,Pachuca,liga_mx,Center-Back (DC),23.46,7.2,42,0,1,49.3,€1.80M,1.8,30/06/2030,,Loan Structure,right,38.6

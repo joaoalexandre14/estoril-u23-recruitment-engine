@@ -1,0 +1,43 @@
+sector,track,Player,Squad,league,sub_role,age_num,nineties,min_pct,G_PK,Ast,recruitment_index,market_value_str,market_value_m,contract_expires,contract_alert,budget_tier,foot,value_efficiency
+FW,exp,Gift Orban,Amedspor,super_lig_turkey,Striker / Inside Fwd (#9 / PL),24.46,14.2,89,15,4,89.2,€12.00M,12.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,42.8
+FW,exp,Brynjólfur Willumsson,Groningen,eredivisie,Striker / Inside Fwd (#9 / PL),26.39,15.1,89,12,1,81.7,€3.00M,3.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,54.8
+FW,u23,José Romero,Tigre,liga_argentina,Striker / Inside Fwd (#9 / PL),22.0,8.8,19,7,2,80.3,N/A,,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,
+FW,exp,Ercan Kara,Rapid Wien,austrian_bundesliga,Striker / Inside Fwd (#9 / PL),30.99,12.2,76,10,2,79.7,€1.20M,1.2,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,71.5
+DF,exp,Deyovaisio Zeefuik,Hertha BSC,2_bundesliga,Center-Back (DC),28.81,9.6,60,3,1,76.9,€1.00M,1.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,73.8
+FW,exp,Peter Christiansen,Viking,eliteserien,Striker / Inside Fwd (#9 / PL),26.0,27.5,92,19,7,76.7,€8.00M,8.0,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,40.2
+MF,exp,Zymer Bytyqi,Kristiansund,eliteserien,Creative / Wide (#10),29.0,8.7,29,2,8,76.0,€1.00M,1.0,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,73.0
+DF,exp,Igor Marques,Mirassol,brasileirao,Full-Back / WB (DD/DE),27.0,31.1,43,4,6,75.9,€5.00M,5.0,10/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,44.4
+MF,exp,Israel Suero,Castellón,segunda_division,Creative / Wide (#10),32.72,11.2,43,7,3,75.6,€400k,0.4,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,108.2
+FW,loan_u23,John Kennedy,Fluminense,brasileirao,Striker / Inside Fwd (#9 / PL),23.0,12.5,17,9,1,74.3,€12.00M,12.0,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,35.7
+FW,exp,Sebastian Grønning,Hertha BSC,2_bundesliga,Striker / Inside Fwd (#9 / PL),29.91,11.2,70,8,2,73.8,€1.00M,1.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,70.9
+MF,u23,Rafik el Arguioui,Cambuur,eredivisie,Creative / Wide (#10),21.42,16.3,96,8,4,73.5,€3.00M,3.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,49.3
+FW,u23,Artem Stepanov,Utrecht,eredivisie,Striker / Inside Fwd (#9 / PL),19.39,9.0,53,7,0,73.3,€10.00M,10.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,36.6
+MF,loan_u23,Adam Huram,Hajduk Split,croatian_hnl,Box-to-Box (#8 / MC),17.81,6.0,33,2,3,72.7,€1.50M,1.5,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,60.4
+DF,exp,Marco Rente,Groningen,eredivisie,Center-Back (DC),29.85,6.6,39,2,2,72.6,€1.30M,1.3,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,63.3
+FW,exp,Ilija Nestorovski,Slaven Belupo,croatian_hnl,Striker / Inside Fwd (#9 / PL),36.81,12.5,69,8,3,72.3,€150k,0.15,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,181.7
+MF,u23,Víctor Fernández,Valladolid,segunda_division,Box-to-Box (#8 / MC),19.15,12.9,49,2,7,72.2,€1.20M,1.2,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,64.8
+DF,exp,Julien Boyer,US Boulogne,ligue2,Full-Back / WB (DD/DE),28.73,12.7,85,4,2,72.2,€600k,0.6,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,85.4
+FW,u23,Tommaso Rubino,Carrarese,serie_b,Mobile / Creative Winger,20.14,8.6,45,6,3,71.9,€2.50M,2.5,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,50.8
+MF,u23,David Zalazar,Banfield,liga_argentina,Creative / Wide (#10),23.0,16.3,34,2,5,71.7,€550k,0.55,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,88.2
+MF,u23,Isaac Babadi,Sparta R.,eredivisie,Creative / Wide (#10),21.74,7.7,45,2,3,71.5,€3.00M,3.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,47.9
+DF,exp,Ivan Miličević,Horsens,danish_superliga,Full-Back / WB (DD/DE),28.46,8.2,48,2,1,71.5,€350k,0.35,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,109.5
+FW,exp,Christoph Lang,LASK,austrian_bundesliga,Striker / Inside Fwd (#9 / PL),24.98,8.8,55,7,0,71.4,€4.00M,4.0,31/05/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),both,44.3
+FW,exp,Janni Serra,AGF,danish_superliga,Striker / Inside Fwd (#9 / PL),28.81,5.4,32,5,0,71.4,€550k,0.55,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,87.8
+DF,u23,Neil Glossoa,Artis Brno,czech_first_league,Full-Back / WB (DD/DE),22.31,13.4,74,2,4,71.1,€1.30M,1.3,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,62.0
+MF,u23,Antonio Cordero,Cádiz,segunda_division,Creative / Wide (#10),20.13,16.3,62,5,5,71.0,€2.50M,2.5,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,50.2
+DF,exp,Yannick Oberleitner,Grazer AK,austrian_bundesliga,Center-Back (DC),24.6,11.6,72,1,2,70.7,€500k,0.5,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,90.9
+FW,exp,Nicolas Binder,Cambuur,eredivisie,Striker / Inside Fwd (#9 / PL),24.97,10.0,59,6,2,70.1,€1.00M,1.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,67.3
+DF,exp,Fabio Fehr,Thun,swiss_super_league,Full-Back / WB (DD/DE),26.96,13.0,72,2,3,69.3,€1.80M,1.8,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,54.2
+DF,exp,Donovan Pines,Grazer AK,austrian_bundesliga,Center-Back (DC),28.82,9.5,59,2,0,69.0,€400k,0.4,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),,98.7
+DF,exp,John Donald,Mallorca,segunda_division,Center-Back (DC),26.34,6.2,24,1,0,68.9,€800k,0.8,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,72.2
+DF,exp,Eneko Aguilar,Sabadell,segunda_division,Full-Back / WB (DD/DE),26.7,5.3,20,1,0,68.5,€300k,0.3,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,113.8
+DF,u23,Emmanuel Kakou,Cercle Brugge,belgian_pro_league,Center-Back (DC),21.51,8.5,53,1,0,68.1,€2.00M,2.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,51.5
+DF,u23,Ousmane Toure,Start,eliteserien,Full-Back / WB (DD/DE),22.0,18.9,63,3,0,66.2,€900k,0.9,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,66.2
+DF,u23,Yoni Gomis,Beveren,belgian_pro_league,Center-Back (DC),21.27,8.8,55,1,0,66.0,€2.00M,2.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),left,49.9
+DF,loan_u23,Iván Román,Atlético Mineiro,brasileirao,Center-Back (DC),19.0,4.9,7,1,0,66.0,€1.50M,1.5,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,54.8
+FW,loan_u23,Prince Kwabena Adu,Viktoria Plzeň,czech_first_league,Striker / Inside Fwd (#9 / PL),23.27,7.8,43,3,1,57.2,€3.00M,3.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,38.4
+FW,loan_u23,Erik Kojzek,Partizan,serbian_superliga,Striker / Inside Fwd (#9 / PL),21.0,7.9,36,3,2,52.3,€2.20M,2.2,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,38.4
+FW,loan_u23,Thiago Borbas,Atlético Mineiro,brasileirao,Mobile / Creative Winger,23.0,5.0,7,2,1,52.2,€3.50M,3.5,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,33.5
+FW,loan_u23,Szymon Włodarczyk,Sturm Graz,austrian_bundesliga,Striker / Inside Fwd (#9 / PL),23.99,3.1,19,1,0,36.4,€500k,0.5,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,46.8
+FW,loan_u23,Garang Kuol,Sparta Prague,czech_first_league,Mobile / Creative Winger,22.3,7.5,42,1,0,31.7,€1.00M,1.0,30/06/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,30.4
+FW,loan_u23,Cristian Olivera,Bahia,brasileirao,Mobile / Creative Winger,23.0,22.2,31,2,2,31.6,€5.00M,5.0,31/12/2027,Pre-Contract (2027),Pre-Contract 2027 (Free),right,18.5
