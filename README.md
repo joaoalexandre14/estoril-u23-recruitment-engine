@@ -4,8 +4,17 @@
 
 **Live Interactive Scouting App (EN / PT):** [estoril-scouting-engine.streamlit.app](https://estoril-scouting-engine.streamlit.app/)  
 **Author:** João Alexandre | MSc Candidate in Green Data Science (ISA–ULisboa) · BSc in Geography (IGOT–ULisboa)  
-**Data Coverage:** 7,049 outfield players ($\ge 225$ min) across 22 global leagues (FBref 2026/27 & full-year 2026) + Transfermarkt valuations & contract expiries (210/225 Top-25 targets enriched)  
+**Data Coverage:** 7,049 outfield players ($\ge 225$ min) across **22 global leagues** (FBref 2026/27 & full-year 2026) + Transfermarkt valuations & contract expiries (210/225 Top-25 targets enriched)  
 **Stack:** Python (`pandas`, `numpy`, `pyarrow`, `scikit-learn`, `scipy`, `matplotlib`, `plotly`, `streamlit`, `requests`, `beautifulsoup4`)
+
+### Covered Leagues (22)
+* **Benchmark & Western Europe (1st Tier):** Liga Portugal (`1.00`), Eredivisie (`1.02`), Belgian Pro League (`0.98`), Scottish Premiership (`0.87`)
+* **Big-4 Second Tiers:** 2. Bundesliga (`0.88`), LaLiga 2 / Segunda División (`0.87`), Serie B (`0.86`), Ligue 2 (`0.84`)
+* **Central, Eastern & Southern Europe:** Süper Lig (`0.95`), Austrian Bundesliga (`0.90`), Swiss Super League (`0.89`), Czech First League (`0.88`), Super League Greece (`0.88`), Croatian HNL (`0.86`), Ekstraklasa (`0.85`), Serbian SuperLiga (`0.82`)
+* **Nordics:** Danish Superliga (`0.90`), Eliteserien (`0.84`), Allsvenskan (`0.82`)
+* **Americas:** Brasileirão (`0.97`), Liga Profesional Argentina (`0.94`), Liga MX (`0.92`)
+
+*(Parentheses indicate the Liga Portugal strength-translation multiplier applied in Stage 1.)*
 
 ---
 
