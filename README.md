@@ -1,8 +1,11 @@
 # Multi-League Football Recruitment Engine, Squad Audit & Valuation Screening (2026/27) — Estoril Praia Case Study
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://estoril-scouting-engine.streamlit.app/)
+
+**Live Interactive Scouting App (EN / PT):** [estoril-scouting-engine.streamlit.app](https://estoril-scouting-engine.streamlit.app/)  
 **Author:** João Alexandre | MSc Candidate in Green Data Science (ISA–ULisboa) · BSc in Geography (IGOT–ULisboa)  
 **Data Coverage:** 7,049 outfield players ($\ge 225$ min) across 22 global leagues (FBref 2026/27 & full-year 2026) + Transfermarkt valuations & contract expiries (210/225 Top-25 targets enriched)  
-**Stack:** Python (`pandas`, `numpy`, `pyarrow`, `scikit-learn`, `scipy`, `matplotlib`, `requests`, `beautifulsoup4`)
+**Stack:** Python (`pandas`, `numpy`, `pyarrow`, `scikit-learn`, `scipy`, `matplotlib`, `plotly`, `streamlit`, `requests`, `beautifulsoup4`)
 
 ---
 
@@ -10,7 +13,7 @@
 
 Data-driven recruitment for mid-table and development-driven clubs in Liga Portugal must solve four practical constraints simultaneously: cross-league performance translation, small-sample volatility, playing-time realism for loans, and commercial feasibility. Raw per-90 rankings systematically inflate lower-tier volume and surface targets that are either priced out of reach or indispensable starters at top clubs.
 
-This repository implements an end-to-end, four-stage recruitment pipeline applied to **Estoril Praia's 2026/27 campaign**. Before screening external markets, `src/03_estoril_squad_audit.py` audits Estoril's current squad ($\ge 225$ min) against Liga Portugal positional distributions:
+This repository implements an end-to-end recruitment pipeline—deployed as an interactive **[bilingual (EN / PT) Streamlit Scouting Dashboard](https://estoril-scouting-engine.streamlit.app/)**—applied to **Estoril Praia's 2026/27 campaign**. Before screening external markets, `src/03_estoril_squad_audit.py` audits Estoril's current squad ($\ge 225$ min) against Liga Portugal positional distributions:
 
 ![Estoril Praia 2026/27 Squad Audit vs. Liga Portugal](outputs/ESTORIL_AUDIT/01_estoril_squad_audit_vs_lp.png)
 
@@ -21,7 +24,7 @@ This repository implements an end-to-end, four-stage recruitment pipeline applie
 
 ---
 
-## 2. Pipeline Architecture & Methodology
+## 2. Pipeline Architecture & Interactive App
 
 1. **`src/01_load_and_adjust.py` — Multi-League Ingestion, Translation & Reliability Shrinkage**
    * Merges three FBref tables (**Standard**, **Shooting**, and **Miscellaneous**) across **22 leagues** (66 CSV exports) into a unified Parquet dataset (`7,049` outfield players $\ge 225$ min: `3,349 MF`, `2,555 DF`, `1,145 FW`).
@@ -46,6 +49,9 @@ This repository implements an end-to-end, four-stage recruitment pipeline applie
 4. **`src/04_enrich_transfermarkt.py` — Commercial Feasibility, Market Value & Contract Screening**
    * Enriches the **225 unique shortlisted players** (Top 25 per track across `FW`, `MF`, `DF`) with **Transfermarkt market values, contract expiry dates, and preferred foot** using fuzzy name/age/club matching, adaptive rate-limit cooldowns, and local JSON caching (**210/225 matched, 93.3% coverage**).
    * Segments targets into actionable commercial tiers (**Accessible Buy $\le$ €4.0M**, **Pre-Contract 2027**, **Loan Structure**, and **Premium Fee $>$ €4.0M**) and computes a log-scaled **Value Efficiency** score.
+
+5. **`src/05_export_dashboard_data.py` & `app.py` — Live Interactive Scouting Dashboard**
+   * Deployed at **[estoril-scouting-engine.streamlit.app](https://estoril-scouting-engine.streamlit.app/)** with an **EN / PT language toggle**, 1-click scouting presets (U23 Buys `<= €3.5M`, 2027 Pre-Contracts, Viable U23 Loans), interactive Market Value Efficiency scatter plot, quick Player Dossiers, and a **Head-to-Head Comparator** (Radar & Percentile Bars) pitting any Estoril player against any shortlisted target and Liga Portugal prototype.
 
 ---
 
@@ -147,12 +153,15 @@ Conversely, the commercial filter surfaced **42 players across the three sectors
 
 ```text
 estoril-u23-recruitment-engine/
+├── app.py                              # Bilingual (EN/PT) Streamlit interactive scouting dashboard
 ├── src/
 │   ├── 01_load_and_adjust.py           # Ingests 22 leagues, translates rates, shrinks & flags loan viability
 │   ├── 02_target_finder_and_dossier.py # LP role prototypes, Top-10 charts & Top-25 / sub-role CSVs
 │   ├── 03_estoril_squad_audit.py       # Estoril 2026/27 squad audit & 4 positional upgrade blueprints
-│   └── 04_enrich_transfermarkt.py      # Transfermarkt value/contract enrichment & value-efficiency plots
+│   ├── 04_enrich_transfermarkt.py      # Transfermarkt value/contract enrichment & value-efficiency plots
+│   └── 05_export_dashboard_data.py     # Exports lightweight Head-to-Head & player-card datasets for Streamlit
 ├── outputs/
+│   ├── DASHBOARD/                      # Pre-computed CSVs powering the live Streamlit app
 │   ├── ESTORIL_AUDIT/                  # Squad audit CSV + 5 comparison visuals (Audit, FW, MF, CB, FB)
 │   ├── MARKET_VALUE/                   # 3 Value-vs-Index plots + enriched master & 2027 expiring CSVs
 │   ├── FW/                             # 7 Top-10 visuals + 6 Top-25 / sub-role CSVs
@@ -163,7 +172,7 @@ estoril-u23-recruitment-engine/
 └── README.md
 ```
 
-### How to Run
+### How to Run Locally
 Export the 22 leagues' FBref player tables (`<league>_standard.csv`, `<league>_shooting.csv`, `<league>_misc.csv`) into `data/raw/`, then run:
 
 ```bash
@@ -172,6 +181,8 @@ python src/01_load_and_adjust.py
 python src/02_target_finder_and_dossier.py
 python src/03_estoril_squad_audit.py
 python src/04_enrich_transfermarkt.py
+python src/05_export_dashboard_data.py
+streamlit run app.py
 ```
 
 ---
