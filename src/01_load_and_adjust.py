@@ -32,7 +32,7 @@ LEAGUE_MULTIPLIERS = {
     "serbian_superliga": 0.82,
 }
 
-# Clubes de patamar financeiro superior -> entram no Track C (Emprestimos Sub-23 & Opcoes Stretch)
+# Clubes de patamar financeiro superior -> Track C (Emprestimos Sub-23 & Oportunidades de Rotacao)
 TOP_TIER_CLUBS = {
     # Portugal
     "Benfica", "Porto", "Sporting CP", "Braga",
@@ -50,7 +50,7 @@ TOP_TIER_CLUBS = {
     "Crvena Zvezda", "Partizan",
     "Olympiacos", "PAOK", "Panathinaikos", "AEK Athens",
     "Galatasaray", "Fenerbahçe", "Beşiktaş", "Trabzonspor", "Başakşehir",
-    # Brasil (clubes de maior orcamento/estrutura -> ideais para Track C1 emprestimo Sub-23)
+    # Brasil
     "Flamengo", "Palmeiras", "Botafogo", "Atlético Mineiro", "São Paulo", "Corinthians",
     "Fluminense", "Internacional", "Grêmio", "Cruzeiro", "Bahia", "Santos",
     "RB Bragantino", "Red Bull Bragantino", "Vasco da Gama",
@@ -186,7 +186,13 @@ def load_league(league_key: str) -> pd.DataFrame:
 
 
 def apply_adjustments(df: pd.DataFrame, prior_90s: float = 5.0, prior_shots: float = 15.0) -> pd.DataFrame:
-    df = df[(df["nineties"] >= 3.0) & (df["primary_pos"].isin(["FW", "MF", "DF"]))].copy()
+    # Calcular maximo de 90s por liga ANTES de remover guarda-redes (ancora real de jornadas jogadas)
+    df = df.copy()
+    df["league_max_90s"] = df.groupby("league")["nineties"].transform("max").replace(0, np.nan)
+    df["playtime_share"] = (df["nineties"] / df["league_max_90s"]).clip(0.0, 1.0).fillna(0.0)
+
+    # Manter jogadores de campo com >= 2.5 90s (~225 min) para apanhar jovens emprestaveis em clubes grandes
+    df = df[(df["nineties"] >= 2.5) & (df["primary_pos"].isin(["FW", "MF", "DF"]))].copy()
 
     # 1. Metricas ofensivas/criacao: ajuste total de liga + shrinkage por 90s
     for col in ATTACK_RATE_METRICS:
@@ -207,7 +213,7 @@ def apply_adjustments(df: pd.DataFrame, prior_90s: float = 5.0, prior_shots: flo
         pos_mean = translated.groupby(df["primary_pos"]).transform("mean")
         df[f"{col}_adj"] = (df["Sh"] * translated + prior_shots * pos_mean) / (df["Sh"] + prior_shots)
 
-    # Corte de idade corrigido: < 24.0 inclui todos os jogadores de 23 anos (ex: 23.8y)
+    # Faixas etarias (< 24.0 garante que todos os jogadores de 23 anos ficam no Sub-23)
     df["age_int"] = np.floor(df["age_num"])
     df["age_tier"] = pd.cut(
         df["age_num"],
@@ -221,20 +227,35 @@ def apply_adjustments(df: pd.DataFrame, prior_90s: float = 5.0, prior_shots: flo
     )
     has_age = df["age_num"].notna()
 
-    # --- TRACKS REALISTAS (clubes acessiveis, >= 450 min) ---
+    # --- TRACKS A & B: REALISTAS (clubes acessiveis, >= 450 min) ---
     base_realistic = (df["nineties"] >= 5.0) & (~is_top_club) & not_estoril & has_age
     df["is_realistic_all_ages"] = base_realistic
     df["is_realistic_u23"] = base_realistic & (df["age_num"] < 24.0)
     df["is_realistic_experienced"] = base_realistic & (df["age_num"] >= 24.0)
 
-    # --- TRACK C: MENOS REALISTAS (clubes de topo -> emprestimo Sub-23 ou stretch) ---
-    df["is_stretch_u23"] = is_top_club & not_estoril & has_age & (df["age_num"] < 24.0) & (df["nineties"] >= 3.0)
-    df["is_stretch_experienced"] = is_top_club & not_estoril & has_age & (df["age_num"] >= 24.0) & (df["nineties"] >= 5.0)
-    df["is_stretch_all_ages"] = df["is_stretch_u23"] | df["is_stretch_experienced"]
+    # --- TRACK C: EMPRESTIMOS & OPORTUNIDADES EM CLUBES DE TOPO (exclui titulares nucleares >45-50% min) ---
+    df["is_loan_u23"] = (
+        is_top_club & not_estoril & has_age
+        & (df["age_num"] < 24.0)
+        & (df["nineties"] >= 2.5)
+        & (df["playtime_share"] <= 0.45)
+    )
+    df["is_stretch_fringe_exp"] = (
+        is_top_club & not_estoril & has_age
+        & (df["age_num"] >= 24.0)
+        & (df["nineties"] >= 3.5)
+        & (df["playtime_share"] <= 0.50)
+    )
+    df["is_stretch_all_ages"] = df["is_loan_u23"] | df["is_stretch_fringe_exp"]
+    df["is_stretch_u23"] = df["is_loan_u23"]  # alias de compatibilidade
 
-    df["market_tier"] = np.where(
-        df["is_realistic_all_ages"], "Realistic",
-        np.where(df["is_stretch_all_ages"], "Stretch (Top Club)", "Low Sample / Estoril")
+    # Titulares/pecas nucleares de clubes grandes (>45% U23 ou >50% 24+) — fora de alcance de emprestimo
+    df["is_unattainable_star"] = is_top_club & not_estoril & (~df["is_stretch_all_ages"]) & (df["nineties"] >= 5.0)
+
+    df["market_tier"] = np.select(
+        [df["is_realistic_all_ages"], df["is_loan_u23"], df["is_stretch_fringe_exp"], df["is_unattainable_star"]],
+        ["Realistic", "U23 Loan Candidate (<=45% min)", "Top-Club Fringe (<=50% min)", "Unattainable Top-Club Starter"],
+        default="Low Sample / Estoril",
     )
     return df
 
@@ -256,12 +277,13 @@ def main():
     adj_df.to_parquet(out_path, index=False)
 
     print(f"\nGuardado em {out_path}")
-    print(f"Total jogadores de campo (>=270 min): {len(adj_df):,}")
-    print(f"  - Realistas Todas as Idades (>=450 min):  {int(adj_df['is_realistic_all_ages'].sum()):,}")
-    print(f"  - Realistas Sub-23 (<24 anos):            {int(adj_df['is_realistic_u23'].sum()):,}")
-    print(f"  - Realistas Experientes (24+ anos):       {int(adj_df['is_realistic_experienced'].sum()):,}")
-    print(f"  - Menos Realistas Sub-23 (Emprestimo):    {int(adj_df['is_stretch_u23'].sum()):,}")
-    print(f"  - Menos Realistas Todas as Idades:        {int(adj_df['is_stretch_all_ages'].sum()):,}")
+    print(f"Total jogadores de campo (>=225 min): {len(adj_df):,}")
+    print(f"  - Realistas Todas as Idades (>=450 min):           {int(adj_df['is_realistic_all_ages'].sum()):,}")
+    print(f"  - Realistas Sub-23 (<24 anos):                     {int(adj_df['is_realistic_u23'].sum()):,}")
+    print(f"  - Realistas Experientes (24+ anos):                {int(adj_df['is_realistic_experienced'].sum()):,}")
+    print(f"  - Track C1 — Emprestimos U23 Viaveis (<=45% min):  {int(adj_df['is_loan_u23'].sum()):,}")
+    print(f"  - Track C2 — Rotacao/Fringe Clubes Topo (<=50%):   {int(adj_df['is_stretch_all_ages'].sum()):,}")
+    print(f"  - Excluidos como Titulares de Topo (Unattainable): {int(adj_df['is_unattainable_star'].sum()):,}")
     print("\nDistribuicao por setor:")
     print(adj_df["primary_pos"].value_counts().to_string())
 

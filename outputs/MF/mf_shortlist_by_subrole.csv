@@ -1,40 +1,121 @@
-sub_role,track,Player,Squad,league,age_num,nineties,G_PK,Ast,sub_role_score,recruitment_index
-Holding (#6 / MDC),Realistic U23 (<24),César Vega,Atlé Tucumán,liga_argentina,22.0,14.3,0,0,3.13,33.3
-Holding (#6 / MDC),Realistic U23 (<24),Fodé Sylla,Sion,swiss_super_league,20.71,6.6,1,0,2.66,43.3
-Holding (#6 / MDC),Realistic U23 (<24),Tiago Cravero,C. Córdoba–SdE,liga_argentina,23.0,9.2,0,0,2.65,32.9
-Holding (#6 / MDC),Realistic U23 (<24),Abdoulaye Doumbia,BK Häcken,allsvenskan,18.0,27.0,2,4,2.51,41.7
-Holding (#6 / MDC),Realistic U23 (<24),Tibe De Vlieger,Gent,belgian_pro_league,21.16,7.1,0,2,2.39,53.7
-Holding (#6 / MDC),Realistic Exp (24+),Franco Ibarra,Rosario Central,liga_argentina,24.0,25.9,0,3,3.37,42.9
-Holding (#6 / MDC),Realistic Exp (24+),Tom Trybull,Halmstad,allsvenskan,32.0,11.0,0,0,2.62,34.3
-Holding (#6 / MDC),Realistic Exp (24+),Fredrik Hammer,Mechelen,belgian_pro_league,25.85,14.4,0,0,2.62,29.9
-Holding (#6 / MDC),Realistic Exp (24+),Alejandro Cabrera,Estudiantes–RC,liga_argentina,33.0,18.9,0,0,2.61,30.6
-Holding (#6 / MDC),Realistic Exp (24+),Pedrinho,Servette FC,swiss_super_league,28.98,15.8,0,1,2.52,33.7
-Holding (#6 / MDC),Stretch U23 Loan,Kamiel Van De Perre,Union SG,belgian_pro_league,22.88,15.5,2,2,1.83,48.1
-Holding (#6 / MDC),Stretch U23 Loan,Cauan Barros,Vasco da Gama,brasileirao,21.0,14.5,3,0,1.45,42.9
-Holding (#6 / MDC),Stretch U23 Loan,César Garza,Monterrey,liga_mx,21.5,8.2,1,0,1.39,36.4
-Box-to-Box (#8 / MC),Realistic U23 (<24),Tiago Andrade,Moreirense,liga_portugal,21.2,9.1,3,3,1.9,75.1
-Box-to-Box (#8 / MC),Realistic U23 (<24),Yusuf Demir,Rapid Wien,austrian_bundesliga,23.58,15.0,4,6,1.78,80.4
-Box-to-Box (#8 / MC),Realistic U23 (<24),Thom van Bergen,Groningen,eredivisie,22.99,16.8,12,5,1.77,78.0
-Box-to-Box (#8 / MC),Realistic U23 (<24),Dylan Aquino,Lanús,liga_argentina,20.0,9.2,6,2,1.4,76.3
-Box-to-Box (#8 / MC),Realistic U23 (<24),Victor Lind,Hammarby,allsvenskan,22.0,26.3,9,13,1.38,81.0
-Box-to-Box (#8 / MC),Realistic Exp (24+),Pity Martínez,Tigre,liga_argentina,32.0,8.2,3,2,1.88,75.7
-Box-to-Box (#8 / MC),Realistic Exp (24+),Siebe Schrijvers,OH Leuven,belgian_pro_league,30.46,13.6,0,4,1.47,64.7
-Box-to-Box (#8 / MC),Realistic Exp (24+),Pablo Rodríguez,Lech Poznań,ekstraklasa,25.41,11.4,6,8,1.43,77.2
-Box-to-Box (#8 / MC),Realistic Exp (24+),Joshua McPake,Hearts,scottish_premiership,25.34,14.9,5,8,1.43,77.5
-Box-to-Box (#8 / MC),Realistic Exp (24+),Ignacio Fernández,Gimnasia–LP,liga_argentina,36.0,26.7,5,6,1.41,70.9
-Box-to-Box (#8 / MC),Stretch U23 Loan,Gianluca Prestianni,Benfica,liga_portugal,20.92,14.9,9,4,1.71,79.9
-Box-to-Box (#8 / MC),Stretch U23 Loan,Khalil Fayad,Hajduk Split,croatian_hnl,22.56,9.2,2,3,1.6,66.5
-Box-to-Box (#8 / MC),Stretch U23 Loan,Kaio César,Corinthians,brasileirao,21.0,18.4,9,2,1.55,70.3
-Playmaker / Wide (#10),Realistic U23 (<24),Rafik el Arguioui,Cambuur,eredivisie,21.42,16.3,8,4,2.66,73.5
-Playmaker / Wide (#10),Realistic U23 (<24),Sondre Ørjasæter,Twente,eredivisie,23.09,11.7,3,9,2.64,77.3
-Playmaker / Wide (#10),Realistic U23 (<24),Bo Hegland,Djurgården,allsvenskan,21.0,27.8,11,17,2.51,81.8
-Playmaker / Wide (#10),Realistic U23 (<24),Oskar Spiten-Nysæter,Molde,eliteserien,18.0,11.8,8,3,2.19,73.6
-Playmaker / Wide (#10),Realistic U23 (<24),Tobias Hedl,Zulte Waregem,belgian_pro_league,23.96,12.1,8,3,2.1,67.9
-Playmaker / Wide (#10),Realistic Exp (24+),Zlatko Tripić,Viking,eliteserien,33.0,25.4,5,24,4.64,95.2
-Playmaker / Wide (#10),Realistic Exp (24+),Juan Brunetta,UANL,liga_mx,29.64,15.4,8,4,3.22,76.4
-Playmaker / Wide (#10),Realistic Exp (24+),Dennis Johnsen,Palermo,serie_b,28.87,15.9,13,7,2.94,77.6
-Playmaker / Wide (#10),Realistic Exp (24+),Kevin Zenon,Atlas,liga_mx,25.42,6.4,2,5,2.83,85.7
-Playmaker / Wide (#10),Realistic Exp (24+),Emil Frederiksen,Istra 1961,croatian_hnl,26.32,16.5,10,6,2.62,80.2
-Playmaker / Wide (#10),Stretch U23 Loan,Claudio Echeverri,Benfica,liga_portugal,21.0,5.5,3,4,3.16,83.7
-Playmaker / Wide (#10),Stretch U23 Loan,Andreas Schjelderup,Benfica,liga_portugal,22.59,9.4,2,5,2.38,76.7
-Playmaker / Wide (#10),Stretch U23 Loan,Esmir Bajraktarevic,PSV,eredivisie,21.81,7.6,1,5,2.26,75.3
+sub_role,lp_prototype,track,Player,Squad,league,age_num,nineties,min_pct,G_PK,Ast,sub_role_score,subrole_sim,subrole_index
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic U23 (<24),César Vega,Atlé Tucumán,liga_argentina,22.0,14.3,30,0,0,3.16,93.9,94.2
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic U23 (<24),Fodé Sylla,Sion,swiss_super_league,20.71,6.6,37,1,0,2.69,96.4,90.2
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic U23 (<24),Tiago Cravero,C. Córdoba–SdE,liga_argentina,23.0,9.2,19,0,0,2.68,95.1,89.5
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic U23 (<24),Abdoulaye Doumbia,BK Häcken,allsvenskan,18.0,27.0,90,2,4,2.54,95.2,88.0
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic U23 (<24),Benjamin Laturnus,Örgryte,allsvenskan,22.0,24.9,83,1,1,2.37,96.5,86.7
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic U23 (<24),Ryan Carr,St Mirren,scottish_premiership,22.27,16.1,77,0,0,2.33,94.6,85.4
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic U23 (<24),Niklas Jensen,Brann,eliteserien,21.0,16.6,55,0,1,2.25,93.9,84.1
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic U23 (<24),Matías Gallardo,Instituto,liga_argentina,22.0,15.3,32,2,1,2.23,94.1,84.0
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic U23 (<24),Oliver Månsson,Göteborg,allsvenskan,16.0,17.0,57,0,3,2.24,92.4,83.3
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic U23 (<24),Leandro Schödler,Zürich,swiss_super_league,20.6,14.7,82,0,1,2.05,95.5,82.7
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic U23 (<24),Tibe De Vlieger,Gent,belgian_pro_league,21.16,7.1,44,0,2,2.42,85.6,81.8
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic U23 (<24),Branko Pavić,Rijeka,croatian_hnl,20.15,16.2,90,0,0,2.22,89.7,81.7
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic U23 (<24),Adetunji Adeshina,Slaven Belupo,croatian_hnl,22.08,12.1,67,0,0,1.93,93.2,80.2
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic U23 (<24),Feta Fetai,Lokomotiva,croatian_hnl,21.64,11.3,63,0,0,1.84,94.3,79.8
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic U23 (<24),Florian Wustinger,Austria Wien,austrian_bundesliga,23.45,7.3,46,0,1,1.92,92.1,79.6
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic Exp (24+),Franco Ibarra,Rosario Central,liga_argentina,24.0,25.9,55,0,3,3.41,94.5,97.2
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic Exp (24+),Fredrik Hammer,Mechelen,belgian_pro_league,25.85,14.4,90,0,0,2.65,96.3,89.7
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic Exp (24+),Alejandro Cabrera,Estudiantes–RC,liga_argentina,33.0,18.9,40,0,0,2.64,96.2,89.6
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic Exp (24+),Tom Trybull,Halmstad,allsvenskan,32.0,11.0,37,0,0,2.65,95.1,89.1
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic Exp (24+),Pedrinho,Servette FC,swiss_super_league,28.98,15.8,88,0,1,2.55,97.1,89.0
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic Exp (24+),Wallisson Luiz,Mirassol,brasileirao,28.0,9.9,14,0,0,2.43,98.1,88.2
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic Exp (24+),Ryan Fosso,Standard Liège,belgian_pro_league,24.54,7.3,46,0,0,2.33,98.4,87.3
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic Exp (24+),Rodrigo Aliendro,Vélez Sarsfield,liga_argentina,34.0,22.6,48,1,0,2.18,97.2,85.0
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic Exp (24+),Pedro Ferreira,Santa Clara,liga_portugal,28.99,13.2,82,1,0,2.4,91.9,84.8
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic Exp (24+),Santeri Väänänen,Karlsruher,2_bundesliga,25.0,10.0,62,0,0,2.15,97.2,84.7
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic Exp (24+),Sergio Sanabria,Puebla,liga_mx,27.63,7.9,46,0,0,2.12,97.7,84.6
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic Exp (24+),Fabien Centonze,Nantes,ligue2,30.96,5.5,37,0,0,2.32,92.9,84.4
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic Exp (24+),Jeppe Grønning,Viborg,danish_superliga,35.61,15.5,91,0,0,2.13,94.7,83.2
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic Exp (24+),Bruno Leyes,Tigre,liga_argentina,24.0,18.9,40,0,0,2.05,95.2,82.6
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Realistic Exp (24+),Cheick Oumar Conde,Beveren,belgian_pro_league,26.44,7.7,48,0,0,1.99,95.7,82.1
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Viable U23 Loan (<=45% min),Leonel Pérez,Grêmio,brasileirao,21.0,8.0,11,0,0,1.23,95.7,73.7
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Viable U23 Loan (<=45% min),Aleks Zekovic,Partizan,serbian_superliga,20.13,4.7,21,0,0,1.27,94.8,73.7
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Viable U23 Loan (<=45% min),Cauan Barros,Vasco da Gama,brasileirao,21.0,14.5,20,3,0,1.46,81.5,69.2
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Viable U23 Loan (<=45% min),Joël van den Berg,Celtic,scottish_premiership,19.89,4.3,20,1,0,1.27,85.4,69.0
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Viable U23 Loan (<=45% min),Djhordney Ferreira,São Paulo,brasileirao,18.0,7.3,10,0,0,1.03,90.2,68.8
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Viable U23 Loan (<=45% min),Alexsander,Atlético Mineiro,brasileirao,22.0,8.0,11,0,1,1.4,78.4,67.0
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Viable U23 Loan (<=45% min),Hugo Camberos,Guadalajara,liga_mx,20.95,5.3,31,0,1,1.04,83.7,65.6
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Viable U23 Loan (<=45% min),David Moses,Slavia Prague,czech_first_league,22.95,5.2,29,0,1,0.9,85.6,65.0
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Viable U23 Loan (<=45% min),Soumaïla Diabaté,RB Salzburg,austrian_bundesliga,22.11,3.3,21,0,0,0.72,88.3,64.4
+Holding (#6 / MDC),João Palhinha · Sergi Altimira,Viable U23 Loan (<=45% min),Noah Fernandez,PSV,eredivisie,18.98,5.0,29,1,0,0.84,83.2,63.2
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic U23 (<24),Tiago Andrade,Moreirense,liga_portugal,21.2,9.1,57,3,3,1.91,64.6,76.2
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic U23 (<24),Thom van Bergen,Groningen,eredivisie,22.99,16.8,99,12,5,1.79,59.3,70.8
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic U23 (<24),Nelson Ishiwatari,Sint-Truiden,belgian_pro_league,21.65,10.0,62,2,2,1.26,82.4,70.4
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic U23 (<24),Dylan Aquino,Lanús,liga_argentina,20.0,9.2,19,6,2,1.42,67.4,66.5
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic U23 (<24),Yusuf Demir,Rapid Wien,austrian_bundesliga,23.58,15.0,94,4,6,1.8,44.8,63.8
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic U23 (<24),Edouard Michut,Fortuna Sittard,eredivisie,23.83,8.9,52,1,2,1.3,64.3,62.2
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic U23 (<24),Nik Žužić,Istra 1961,croatian_hnl,17.58,10.6,59,4,4,1.36,59.0,60.9
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic U23 (<24),Lautaro Gómez,Banfield,liga_argentina,22.0,16.2,34,6,1,0.83,82.7,60.8
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic U23 (<24),Anton Kurochkin,Brommapojkarna,allsvenskan,22.0,10.3,34,4,2,0.96,76.1,60.4
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic U23 (<24),Modibo Fofana,Antwerp,belgian_pro_league,19.16,9.0,56,3,0,0.82,80.6,59.5
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic U23 (<24),Victor Lind,Hammarby,allsvenskan,22.0,26.3,88,9,13,1.4,47.6,56.2
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic U23 (<24),Gabriele Parlanti,Carrarese,serie_b,22.93,17.0,89,5,3,0.64,80.9,55.6
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic U23 (<24),Mathys Houdayer,Stade Laval,ligue2,21.67,12.8,85,4,0,1.06,58.3,53.8
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic U23 (<24),Borja Vázquez,Cádiz,segunda_division,21.95,11.6,44,4,2,1.04,58.5,53.5
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic U23 (<24),Nicolas Schelotto,Gimnasia–LP,liga_argentina,19.0,16.6,35,3,4,1.1,55.0,53.1
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic Exp (24+),Simion Michez,Mechelen,belgian_pro_league,24.89,10.5,66,4,0,1.03,77.2,62.6
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic Exp (24+),Lucas Piazon,Wieczysta,ekstraklasa,32.95,15.0,83,5,2,0.78,86.7,61.7
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic Exp (24+),Pablo Rodríguez,Lech Poznań,ekstraklasa,25.41,11.4,63,6,8,1.44,56.2,61.4
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic Exp (24+),Tanguy Coulibaly,Samsunspor,super_lig_turkey,25.87,9.1,57,4,4,0.98,76.9,61.3
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic Exp (24+),Pity Martínez,Tigre,liga_argentina,32.0,8.2,17,3,2,1.9,34.3,60.8
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic Exp (24+),Nolan Gillot,La Louvière,belgian_pro_league,24.17,8.7,54,3,1,1.0,75.0,60.8
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic Exp (24+),Camilo Mena,Korona Kielce,ekstraklasa,24.25,9.9,55,6,0,1.13,67.3,59.9
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic Exp (24+),Lucas Menossi,Unión,liga_argentina,33.0,10.8,23,4,1,0.5,93.7,58.8
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic Exp (24+),Leonel Bucca,Ind. Rivadavia,liga_argentina,26.0,8.4,18,4,1,0.64,86.7,58.5
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic Exp (24+),Nico Maier,Thun,swiss_super_league,26.5,9.3,52,3,1,0.72,82.2,58.1
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic Exp (24+),Roman Květ,Bohemians 1905,czech_first_league,29.04,13.3,74,5,3,1.0,66.1,56.4
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic Exp (24+),Joshua McPake,Hearts,scottish_premiership,25.34,14.9,71,5,8,1.44,45.7,56.1
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic Exp (24+),Siebe Schrijvers,OH Leuven,belgian_pro_league,30.46,13.6,85,0,4,1.49,43.2,56.0
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic Exp (24+),Ignacio Fernández,Gimnasia–LP,liga_argentina,36.0,26.7,56,5,6,1.42,46.2,55.9
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Realistic Exp (24+),Antoine Larose,Annecy FC,ligue2,33.93,11.4,76,3,4,0.64,80.9,55.6
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Viable U23 Loan (<=45% min),Kaio César,Corinthians,brasileirao,21.0,18.4,26,9,2,1.57,59.8,66.1
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Viable U23 Loan (<=45% min),Thapelo Maseko,FC Copenhagen,danish_superliga,23.14,3.0,18,4,0,0.86,78.6,59.4
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Viable U23 Loan (<=45% min),Fabio Miretti,Beşiktaş,super_lig_turkey,23.41,3.6,22,3,0,0.89,76.7,59.2
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Viable U23 Loan (<=45% min),Etnik Brruti,Hajduk Split,croatian_hnl,22.83,2.9,16,1,1,0.61,82.4,55.7
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Viable U23 Loan (<=45% min),Rokas Pukstas,Hajduk Split,croatian_hnl,22.35,3.0,17,2,1,0.78,72.9,54.8
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Viable U23 Loan (<=45% min),Denzel De Roeve,Union SG,belgian_pro_league,22.39,5.0,31,2,1,0.53,83.3,54.3
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Viable U23 Loan (<=45% min),Ramon Rique,Vasco da Gama,brasileirao,18.0,2.7,4,1,2,0.65,74.6,52.7
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Viable U23 Loan (<=45% min),Wallace,RB Bragantino,brasileirao,20.33,24.6,34,5,5,0.74,64.2,49.5
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Viable U23 Loan (<=45% min),Félix Lemaréchal,Club Brugge,belgian_pro_league,23.4,6.5,41,2,1,0.68,65.2,48.7
+Box-to-Box (#8 / MC),Victor Froholdt · Sergi Altimira,Viable U23 Loan (<=45% min),Adam Huram,Hajduk Split,croatian_hnl,17.81,6.0,33,2,3,0.66,65.0,48.1
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Rafik el Arguioui,Cambuur,eredivisie,21.42,16.3,96,8,4,2.69,93.4,80.2
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Bo Hegland,Djurgården,allsvenskan,21.0,27.8,93,11,17,2.53,95.3,79.8
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Sondre Ørjasæter,Twente,eredivisie,23.09,11.7,69,3,9,2.66,87.6,77.1
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Oskar Spiten-Nysæter,Molde,eliteserien,18.0,11.8,39,8,3,2.21,92.7,75.9
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Antonio Cordero,Cádiz,segunda_division,20.13,16.3,62,5,5,1.83,93.8,73.3
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Jakob Breum,Saint-Étienne,ligue2,23.12,11.0,73,3,6,1.81,93.6,73.1
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Yaser Asprilla,Girona,segunda_division,23.12,10.0,38,6,2,1.93,91.3,72.9
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Souleymane Keita,USL Dunkerque,ligue2,21.02,8.2,55,4,5,1.85,91.0,72.1
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Olti Hyseni,SønderjyskE,danish_superliga,19.46,9.4,55,4,3,1.74,91.9,71.6
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Christian Rasmussen,Bochum,2_bundesliga,23.95,11.4,71,5,2,1.74,91.5,71.4
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Tobias Hedl,Zulte Waregem,belgian_pro_league,23.96,12.1,76,8,3,2.12,83.0,70.3
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Levi Smans,Heerenveen,eredivisie,22.77,10.5,62,1,6,2.04,83.7,70.0
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),João Cruz,Athletico–PR,brasileirao,19.0,15.8,22,2,7,1.83,87.2,70.0
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Petter Nosa Dahl,Rapid Wien,austrian_bundesliga,23.94,12.8,80,10,2,2.09,82.3,69.7
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Felipe Chávez,Magdeburg,2_bundesliga,19.73,6.7,42,4,2,1.61,89.8,69.5
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Zlatko Tripić,Viking,eliteserien,33.0,25.4,85,5,24,4.7,86.3,93.1
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Juan Brunetta,UANL,liga_mx,29.64,15.4,91,8,4,3.26,91.9,84.1
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Kevin Zenon,Atlas,liga_mx,25.42,6.4,38,2,5,2.86,94.6,82.2
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Dennis Johnsen,Palermo,serie_b,28.87,15.9,84,13,7,2.96,92.3,81.9
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Emil Frederiksen,Istra 1961,croatian_hnl,26.32,16.5,92,10,6,2.65,95.8,81.1
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Josip Brekalo,Hertha BSC,2_bundesliga,28.53,15.8,99,6,8,2.51,94.7,79.4
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Lorenzo Insigne,Sampdoria,serie_b,35.58,6.7,35,4,3,2.2,97.9,78.4
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Yoann Cathline,Utrecht,eredivisie,24.45,13.9,82,6,3,2.3,95.1,77.8
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Fabian Reese,Wolfsburg,2_bundesliga,29.09,15.3,96,6,7,2.49,90.1,76.9
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Óscar Aranda,Famalicão,liga_portugal,24.68,5.9,37,5,1,2.56,88.6,76.7
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Mattéo Tramoni,Pisa,serie_b,26.95,10.1,53,4,5,2.33,92.4,76.7
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Israel Suero,Castellón,segunda_division,32.72,11.2,43,7,3,2.27,93.0,76.5
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Alexandros Kyziridis,Yeni Çorumspor,super_lig_turkey,26.29,13.1,82,5,4,2.16,94.7,76.5
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Donat Rrudhani,Sion,swiss_super_league,27.67,12.0,67,4,4,1.92,97.5,75.9
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Jacob Ondrejka,Groningen,eredivisie,24.33,7.8,46,4,2,2.11,94.2,75.8
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Claudio Echeverri,Benfica,liga_portugal,21.0,5.5,34,3,4,3.19,96.7,86.0
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Daniel Rodriguez,Dinamo Zagreb,croatian_hnl,21.4,5.5,31,2,3,1.7,95.3,73.0
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Esmir Bajraktarevic,PSV,eredivisie,21.81,7.6,45,1,5,2.28,84.4,72.3
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Keny Arroyo,Cruzeiro,brasileirao,19.0,19.6,27,4,7,1.83,91.4,72.1
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Óscar Perea,América,liga_mx,21.26,6.5,38,3,2,1.8,90.1,71.2
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Luis Guilherme,Sporting CP,liga_portugal,20.89,7.2,45,3,1,1.57,86.1,67.4
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Jan Virgili,Club Brugge,belgian_pro_league,20.44,6.9,43,2,2,1.11,93.6,67.3
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Bahereba Guirassy,Young Boys,swiss_super_league,20.34,5.5,31,2,2,1.13,92.9,67.1
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Alan Minda,Atlético Mineiro,brasileirao,22.0,9.6,13,2,3,1.24,87.9,65.5
+Creative / Wide (#10),Gabriel Veiga · Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Ilhan Fakili,Beşiktaş,super_lig_turkey,20.95,5.7,36,1,2,1.54,81.1,64.6

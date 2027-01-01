@@ -1,9 +1,26 @@
-Player,Squad,league,sub_role,age_num,nineties,G_PK,Ast,role_score,similarity,recruitment_index
-Zlatko Tripić,Viking,eliteserien,Playmaker / Wide (#10),33.0,25.4,5,24,2.66,89.4,95.2
-Kevin Zenon,Atlas,liga_mx,Playmaker / Wide (#10),25.42,6.4,2,5,1.73,94.6,85.7
-Bo Hegland,Djurgården,allsvenskan,Playmaker / Wide (#10),21.0,27.8,11,17,1.35,96.9,81.8
-Victor Lind,Hammarby,allsvenskan,Box-to-Box (#8 / MC),22.0,26.3,9,13,1.38,94.2,81.0
-Yusuf Demir,Rapid Wien,austrian_bundesliga,Box-to-Box (#8 / MC),23.58,15.0,4,6,1.67,84.7,80.4
-Emil Frederiksen,Istra 1961,croatian_hnl,Playmaker / Wide (#10),26.32,16.5,10,6,1.28,95.3,80.2
-Younes Taha El Idrissi,Twente,eredivisie,Playmaker / Wide (#10),24.1,12.3,3,5,1.39,91.5,79.9
-Ylyas Chouaref,Sion,swiss_super_league,Box-to-Box (#8 / MC),26.05,12.8,3,6,1.26,93.9,79.4
+Player,Squad,league,sub_role,age_num,nineties,min_pct,G_PK,Ast,role_score,similarity,recruitment_index
+Zlatko Tripić,Viking,eliteserien,Creative / Wide (#10),33.0,25.4,85,5,24,2.69,89.4,95.2
+Kevin Zenon,Atlas,liga_mx,Creative / Wide (#10),25.42,6.4,38,2,5,1.75,94.7,85.7
+Bo Hegland,Djurgården,allsvenskan,Creative / Wide (#10),21.0,27.8,93,11,17,1.36,96.8,81.7
+Victor Lind,Hammarby,allsvenskan,Box-to-Box (#8 / MC),22.0,26.3,88,9,13,1.4,94.2,81.0
+Yusuf Demir,Rapid Wien,austrian_bundesliga,Box-to-Box (#8 / MC),23.58,15.0,94,4,6,1.68,84.7,80.4
+Emil Frederiksen,Istra 1961,croatian_hnl,Creative / Wide (#10),26.32,16.5,92,10,6,1.29,95.3,80.2
+Younes Taha El Idrissi,Twente,eredivisie,Creative / Wide (#10),24.1,12.3,72,3,5,1.41,91.5,79.9
+Ylyas Chouaref,Sion,swiss_super_league,Box-to-Box (#8 / MC),26.05,12.8,71,3,6,1.28,93.9,79.3
+Irakli Yegoian,Excelsior,eredivisie,Box-to-Box (#8 / MC),22.79,15.5,91,3,7,1.23,95.1,79.3
+Thom van Bergen,Groningen,eredivisie,Box-to-Box (#8 / MC),22.99,16.8,99,12,5,1.59,81.8,77.9
+Donat Rrudhani,Sion,swiss_super_league,Creative / Wide (#10),27.67,12.0,67,4,4,1.05,96.8,77.7
+Dennis Johnsen,Palermo,serie_b,Creative / Wide (#10),28.87,15.9,84,13,7,1.3,89.3,77.5
+Josip Brekalo,Hertha BSC,2_bundesliga,Creative / Wide (#10),28.53,15.8,99,6,8,1.07,95.5,77.5
+Joshua McPake,Hearts,scottish_premiership,Box-to-Box (#8 / MC),25.34,14.9,71,5,8,1.42,85.4,77.4
+Sondre Ørjasæter,Twente,eredivisie,Creative / Wide (#10),23.09,11.7,69,3,9,1.31,88.0,77.1
+Pablo Rodríguez,Lech Poznań,ekstraklasa,Box-to-Box (#8 / MC),25.41,11.4,63,6,8,1.46,83.6,77.0
+Lorenzo Insigne,Sampdoria,serie_b,Creative / Wide (#10),35.58,6.7,35,4,3,1.02,95.7,76.9
+Juan Brunetta,UANL,liga_mx,Creative / Wide (#10),29.64,15.4,91,8,4,1.31,86.4,76.4
+Téji Savanier,Metz,ligue2,Box-to-Box (#8 / MC),35.03,10.5,70,3,4,1.19,89.7,76.3
+Dylan Aquino,Lanús,liga_argentina,Box-to-Box (#8 / MC),20.0,9.2,19,6,2,1.21,88.7,76.2
+Yoann Cathline,Utrecht,eredivisie,Creative / Wide (#10),24.45,13.9,82,6,3,1.1,91.8,76.1
+Berkan Kutlu,Kocaelispor,super_lig_turkey,Box-to-Box (#8 / MC),28.93,15.1,94,4,4,0.9,97.1,76.1
+Zymer Bytyqi,Kristiansund,eliteserien,Creative / Wide (#10),29.0,8.7,29,2,8,1.21,88.4,76.0
+Fabian Reese,Wolfsburg,2_bundesliga,Creative / Wide (#10),29.09,15.3,96,6,7,1.11,90.7,75.8
+Pity Martínez,Tigre,liga_argentina,Box-to-Box (#8 / MC),32.0,8.2,17,3,2,1.7,74.1,75.7

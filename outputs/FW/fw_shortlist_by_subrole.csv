@@ -1,27 +1,81 @@
-sub_role,track,Player,Squad,league,age_num,nineties,G_PK,Ast,sub_role_score,recruitment_index
-Striker (#9 / PL),Realistic U23 (<24),Daniele Montevago,Modena,serie_b,23.79,5.5,7,1,2.32,83.7
-Striker (#9 / PL),Realistic U23 (<24),Robbie Ure,Sirius,allsvenskan,21.0,14.9,15,2,2.2,80.8
-Striker (#9 / PL),Realistic U23 (<24),Samed Baždar,Sint-Truiden,belgian_pro_league,22.92,9.2,8,2,2.08,81.4
-Striker (#9 / PL),Realistic U23 (<24),Adrian Baquerin,Valladolid,segunda_division,19.83,12.2,10,1,1.92,76.5
-Striker (#9 / PL),Realistic U23 (<24),Tahiel Jiménez,Santos Laguna,liga_mx,20.94,5.2,6,0,1.89,76.8
-Striker (#9 / PL),Realistic Exp (24+),Gift Orban,Amedspor,super_lig_turkey,24.46,14.2,15,4,2.74,87.7
-Striker (#9 / PL),Realistic Exp (24+),Brynjólfur Willumsson,Groningen,eredivisie,26.39,15.1,12,1,2.27,81.1
-Striker (#9 / PL),Realistic Exp (24+),Daniel Mosquera,Hellas Verona,serie_b,27.2,12.0,12,0,2.11,73.7
-Striker (#9 / PL),Realistic Exp (24+),Rilind Nivokazi,Sion,swiss_super_league,26.93,9.4,9,0,1.91,75.4
-Striker (#9 / PL),Realistic Exp (24+),Dawid Kurminowski,Kalamata,super_league_greece,27.85,6.8,7,0,1.91,74.2
-Striker (#9 / PL),Stretch U23 Loan,Oumar Diakité,Sturm Graz,austrian_bundesliga,23.03,8.4,10,0,2.48,82.3
-Striker (#9 / PL),Stretch U23 Loan,John Kennedy,Fluminense,brasileirao,23.0,12.5,9,1,2.0,75.5
-Striker (#9 / PL),Stretch U23 Loan,Samu Omorodion,Porto,liga_portugal,22.66,5.6,5,1,1.67,75.6
-Winger / Creator (EE/ED/SA),Realistic U23 (<24),Lutfi Dalipi,Vaduz,swiss_super_league,20.61,17.8,8,9,2.64,68.6
-Winger / Creator (EE/ED/SA),Realistic U23 (<24),Samuel Krasniqi,Grasshopper,swiss_super_league,21.99,18.0,4,8,2.46,53.0
-Winger / Creator (EE/ED/SA),Realistic U23 (<24),Jeremías Lázaro,Instituto,liga_argentina,21.0,12.0,3,4,2.33,52.5
-Winger / Creator (EE/ED/SA),Realistic U23 (<24),Facundo Jainikoski,Arg Juniors,liga_argentina,17.0,8.5,0,2,2.05,37.3
-Winger / Creator (EE/ED/SA),Realistic U23 (<24),Jhon Rentería,Sarmiento–J,liga_argentina,20.0,7.0,1,2,1.83,47.2
-Winger / Creator (EE/ED/SA),Realistic Exp (24+),Chiquinho,Alverca,liga_portugal,26.9,11.4,1,6,4.44,58.5
-Winger / Creator (EE/ED/SA),Realistic Exp (24+),Sebastián Villa,Ind. Rivadavia,liga_argentina,29.0,19.4,0,8,3.35,43.3
-Winger / Creator (EE/ED/SA),Realistic Exp (24+),Cristian Carracedo,Córdoba,segunda_division,31.09,14.5,1,7,2.66,50.4
-Winger / Creator (EE/ED/SA),Realistic Exp (24+),Fabio Maistro,Juve Stabia,serie_b,28.74,9.0,1,4,2.54,47.1
-Winger / Creator (EE/ED/SA),Realistic Exp (24+),Renato Steffen,Lugano,swiss_super_league,35.16,9.8,3,4,2.46,56.3
-Winger / Creator (EE/ED/SA),Stretch U23 Loan,Oscar Gloukh,Ajax,eredivisie,22.75,12.4,1,9,2.58,54.8
-Winger / Creator (EE/ED/SA),Stretch U23 Loan,William Gomes,Porto,liga_portugal,20.8,7.5,2,2,1.85,57.5
-Winger / Creator (EE/ED/SA),Stretch U23 Loan,Noah Saviolo,Trabzonspor,super_lig_turkey,22.82,8.5,2,2,1.75,55.0
+sub_role,lp_prototype,track,Player,Squad,league,age_num,nineties,min_pct,G_PK,Ast,sub_role_score,subrole_sim,subrole_index
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic U23 (<24),Daniele Montevago,Modena,serie_b,23.79,5.5,29,7,1,2.36,97.8,88.0
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic U23 (<24),Samed Baždar,Sint-Truiden,belgian_pro_league,22.92,9.2,57,8,2,2.11,98.9,86.2
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic U23 (<24),José Romero,Tigre,liga_argentina,22.0,8.8,19,7,2,1.66,97.5,81.2
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic U23 (<24),Milan Zonneveld,Sparta R.,eredivisie,23.23,12.7,75,8,2,1.5,98.6,80.2
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic U23 (<24),Marco Hoffmann,Hartberg,austrian_bundesliga,23.15,14.8,92,12,1,1.72,94.3,80.1
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic U23 (<24),Tahiel Jiménez,Santos Laguna,liga_mx,20.94,5.2,31,6,0,1.92,90.1,80.0
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic U23 (<24),Robbie Ure,Sirius,allsvenskan,21.0,14.9,50,15,2,2.24,82.8,79.4
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic U23 (<24),Paulos Abraham,Hammarby,allsvenskan,23.0,26.4,88,18,6,1.47,96.4,78.8
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic U23 (<24),Marcus Reed,Aalesund,eliteserien,17.0,13.5,45,11,4,1.55,93.4,78.0
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic U23 (<24),Artem Stepanov,Utrecht,eredivisie,19.39,9.0,53,7,0,1.87,86.3,77.6
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic U23 (<24),Adrian Baquerin,Valladolid,segunda_division,19.83,12.2,46,10,1,1.96,81.5,76.0
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic U23 (<24),Josúe Vergara,Gent,belgian_pro_league,19.44,10.3,64,7,0,1.58,88.2,75.7
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic U23 (<24),Srđan Hrstić,Rheindorf Altach,austrian_bundesliga,23.46,5.2,32,4,1,1.03,97.9,75.3
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic U23 (<24),Norman Bassette,Westerlo,belgian_pro_league,22.15,13.2,82,8,1,1.43,89.6,75.0
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic U23 (<24),Kristian Lonebu,Molde,eliteserien,19.0,19.4,65,13,2,1.46,86.1,73.5
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic Exp (24+),Gift Orban,Amedspor,super_lig_turkey,24.46,14.2,89,15,4,2.78,96.8,91.6
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic Exp (24+),Brynjólfur Willumsson,Groningen,eredivisie,26.39,15.1,89,12,1,2.31,94.6,86.0
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic Exp (24+),Daniel Mosquera,Hellas Verona,serie_b,27.2,12.0,63,12,0,2.15,92.8,83.5
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic Exp (24+),Ercan Kara,Rapid Wien,austrian_bundesliga,30.99,12.2,76,10,2,1.88,94.3,81.7
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic Exp (24+),Rilind Nivokazi,Sion,swiss_super_league,26.93,9.4,52,9,0,1.94,92.2,81.2
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic Exp (24+),Dawid Kurminowski,Kalamata,super_league_greece,27.85,6.8,45,7,0,1.94,87.2,78.7
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic Exp (24+),Peter Christiansen,Viking,eliteserien,26.0,27.5,92,19,7,1.38,96.4,77.9
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic Exp (24+),Mohamed Lamine Diaby,Raków,ekstraklasa,25.95,5.6,31,5,1,1.54,92.1,77.3
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic Exp (24+),Percan,Córdoba,segunda_division,25.13,14.9,57,10,4,1.29,96.1,76.9
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic Exp (24+),Samuel Adeniran,LASK,austrian_bundesliga,28.25,6.6,41,5,3,1.37,92.6,75.9
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic Exp (24+),Jordi Sánchez,Wisła Kraków,ekstraklasa,32.14,16.9,94,13,2,1.49,89.9,75.7
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic Exp (24+),Sebastian Grønning,Hertha BSC,2_bundesliga,29.91,11.2,70,8,2,1.33,92.9,75.7
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic Exp (24+),Janni Serra,AGF,danish_superliga,28.81,5.4,32,5,0,1.4,90.4,75.1
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic Exp (24+),Christoph Lang,LASK,austrian_bundesliga,24.98,8.8,55,7,0,1.5,87.1,74.4
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Realistic Exp (24+),Federico Bonazzoli,Cremonese,serie_b,29.62,11.9,63,8,2,1.23,91.4,74.0
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Viable U23 Loan (<=45% min),John Kennedy,Fluminense,brasileirao,23.0,12.5,17,9,1,2.03,85.9,78.9
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Viable U23 Loan (<=45% min),Franculino Djú,Trabzonspor,super_lig_turkey,22.51,4.7,29,4,2,1.69,90.9,78.1
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Viable U23 Loan (<=45% min),Aaron Bibout,Genk,belgian_pro_league,22.33,5.0,31,4,0,1.45,89.0,74.9
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Viable U23 Loan (<=45% min),Armando González,Olympiacos,super_league_greece,23.7,5.0,33,4,0,1.07,85.9,69.7
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Viable U23 Loan (<=45% min),Kevin Kelsy,Rangers,scottish_premiership,22.43,7.7,37,5,0,0.94,83.4,67.2
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Viable U23 Loan (<=45% min),Belmin Beganovic,Sturm Graz,austrian_bundesliga,22.31,2.5,16,2,0,0.76,82.2,64.8
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Viable U23 Loan (<=45% min),Prince Kwabena Adu,Viktoria Plzeň,czech_first_league,23.27,7.8,43,3,1,0.57,68.0,55.9
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Viable U23 Loan (<=45% min),Néiser Villarreal,Cruzeiro,brasileirao,20.0,8.4,12,3,1,0.45,68.9,55.2
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Viable U23 Loan (<=45% min),Erik Kojzek,Partizan,serbian_superliga,21.0,7.9,36,3,2,0.43,61.9,51.5
+Striker / Inside Fwd (#9 / PL),Vangelis Pavlidis · Luis Suárez · Samu Omorodion,Viable U23 Loan (<=45% min),Stanley Iheanacho,Midtjylland,danish_superliga,21.62,6.7,39,3,1,0.1,66.5,50.7
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Samuel Krasniqi,Grasshopper,swiss_super_league,21.99,18.0,100,4,8,2.51,93.9,78.1
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Jeremías Lázaro,Instituto,liga_argentina,21.0,12.0,25,3,4,2.37,94.5,77.1
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Lutfi Dalipi,Vaduz,swiss_super_league,20.61,17.8,99,8,9,2.68,85.0,75.3
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Facundo Jainikoski,Arg Juniors,liga_argentina,17.0,8.5,18,0,2,2.09,87.3,70.9
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Zsombor Gruber,La Louvière,belgian_pro_league,22.32,9.5,59,1,3,1.72,92.9,70.2
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Jhon Rentería,Sarmiento–J,liga_argentina,20.0,7.0,15,1,2,1.86,89.3,69.7
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Jeppe Kjær,Mjällby,allsvenskan,21.0,16.2,54,3,3,1.85,84.8,67.4
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Aymen Sliti,Excelsior,eredivisie,20.78,11.3,66,5,3,1.58,85.3,65.1
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Gabriel Wesseh,Fredrikstad,eliteserien,17.0,9.6,32,5,2,1.49,86.9,65.1
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Áki Samuelsen,Mjällby,allsvenskan,21.0,13.9,46,2,3,1.41,88.1,64.9
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Tommaso Rubino,Carrarese,serie_b,20.14,8.6,45,6,3,1.61,81.2,63.4
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Charly Horneman,Viborg,danish_superliga,22.78,14.0,82,5,3,1.29,85.8,62.7
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Ian Subiabre,Tigre,liga_argentina,19.0,9.7,20,1,2,1.08,88.9,62.2
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Kai Fotheringham,St Johnstone,scottish_premiership,23.71,8.8,42,4,2,1.25,85.4,62.1
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic U23 (<24),Tay Abed,Valladolid,segunda_division,22.82,6.8,26,2,1,1.12,86.6,61.5
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Chiquinho,Alverca,liga_portugal,26.9,11.4,71,1,6,4.52,94.9,97.4
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Sebastián Villa,Ind. Rivadavia,liga_argentina,29.0,19.4,41,0,8,3.42,90.5,85.0
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Renato Steffen,Lugano,swiss_super_league,35.16,9.8,54,3,4,2.5,99.3,80.7
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Fabio Maistro,Juve Stabia,serie_b,28.74,9.0,47,1,4,2.58,94.2,78.9
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Cristian Carracedo,Córdoba,segunda_division,31.09,14.5,55,1,7,2.71,90.4,78.3
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Moses Usor,LASK,austrian_bundesliga,24.9,8.5,53,4,5,2.46,94.3,77.9
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Bartosz Nowak,Katowice,ekstraklasa,33.35,17.8,99,5,12,2.46,86.5,74.0
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Jurica Poldrugač,Rudeš,croatian_hnl,29.39,9.2,51,0,4,2.04,91.9,72.7
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Barış Atik,Magdeburg,2_bundesliga,31.98,14.6,91,1,9,2.09,86.9,70.7
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Niklas Castro,Brann,eliteserien,30.0,13.7,46,1,3,1.97,88.2,70.2
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Raffaele Russo,Avellino,serie_b,27.88,16.8,88,9,5,1.76,85.7,67.0
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Leonardo Sequeira,Huracán,liga_argentina,30.0,10.6,22,2,2,1.45,89.8,66.2
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Jesse Randall,Dundee United,scottish_premiership,24.37,17.0,81,4,4,1.68,85.2,66.0
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Diego Bri,Córdoba,segunda_division,24.3,13.5,51,4,4,1.39,90.4,65.9
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Realistic Exp (24+),Guiu,Virtus Entella,serie_b,26.28,13.3,70,3,2,1.53,87.0,65.5
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Leonel Flores,Boca Juniors,liga_argentina,18.0,12.1,25,3,2,1.45,91.1,66.8
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Exequiel Zeballos,Boca Juniors,liga_argentina,23.0,5.1,11,1,3,1.64,83.2,64.6
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Cristian Olivera,Bahia,brasileirao,23.0,22.2,31,2,2,1.57,82.1,63.4
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Mateo Biondic,Union SG,belgian_pro_league,23.44,5.7,36,2,4,1.18,76.3,56.9
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Garang Kuol,Sparta Prague,czech_first_league,22.3,7.5,42,1,0,0.96,78.3,55.8
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Rayane Bounida,Ajax,eredivisie,20.83,3.6,21,2,0,0.8,79.3,54.8
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Vitor Roque,Palmeiras,brasileirao,20.0,13.2,18,3,1,1.21,64.6,51.3
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Tetê,São Paulo,brasileirao,21.5,14.6,20,2,1,0.31,76.9,49.0
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Mateo Lisica,Dinamo Zagreb,croatian_hnl,23.48,5.2,29,0,0,0.62,70.0,48.5
+Mobile / Creative Winger,Gianluca Prestianni · Andreas Schjelderup,Viable U23 Loan (<=45% min),Gonzalo Tapia,São Paulo,brasileirao,23.0,3.1,4,0,0,0.34,73.4,47.6

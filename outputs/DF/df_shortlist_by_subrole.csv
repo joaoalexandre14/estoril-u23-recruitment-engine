@@ -1,27 +1,81 @@
-sub_role,track,Player,Squad,league,age_num,nineties,G_PK,Ast,sub_role_score,recruitment_index
-Center-Back (DC),Realistic U23 (<24),Demián Domínguez,Defensa,liga_argentina,20.0,6.0,0,0,2.34,88.1
-Center-Back (DC),Realistic U23 (<24),Santiago Daniele,Banfield,liga_argentina,20.0,14.3,1,1,2.0,76.7
-Center-Back (DC),Realistic U23 (<24),Roggerio Nyakossi,OH Leuven,belgian_pro_league,22.97,13.7,0,1,1.79,68.6
-Center-Back (DC),Realistic U23 (<24),Kevin Jappert,Barracas Central,liga_argentina,21.0,16.3,1,1,1.77,73.9
-Center-Back (DC),Realistic U23 (<24),Joshua M'Bahia,Clermont Foot,ligue2,21.7,10.6,0,0,1.72,73.8
-Center-Back (DC),Realistic Exp (24+),Alexander Hack,Zürich,swiss_super_league,33.32,8.5,1,1,3.45,91.5
-Center-Back (DC),Realistic Exp (24+),Nico Carrera,Atlante,liga_mx,24.66,14.1,1,0,2.09,70.9
-Center-Back (DC),Realistic Exp (24+),Marcus Mathisen,St Pauli,2_bundesliga,30.84,8.3,1,0,2.08,69.9
-Center-Back (DC),Realistic Exp (24+),Shawn Adewoye,Lommel,belgian_pro_league,26.51,12.4,0,0,2.05,78.1
-Center-Back (DC),Realistic Exp (24+),Oscar Sanz,Sabadell,segunda_division,26.82,16.0,2,0,2.0,70.0
-Center-Back (DC),Stretch U23 Loan,Massire Sylla,Union SG,belgian_pro_league,21.98,13.0,2,0,3.39,91.7
-Center-Back (DC),Stretch U23 Loan,Štěpán Chaloupek,Slavia Prague,czech_first_league,23.82,6.9,2,1,2.14,74.2
-Center-Back (DC),Stretch U23 Loan,Nohim Chibani,Union SG,belgian_pro_league,23.24,4.8,0,0,1.85,74.3
-Full-Back / WB (DD/DE),Realistic U23 (<24),Mateo Del Blanco,Unión,liga_argentina,22.0,15.5,2,1,3.92,68.2
-Full-Back / WB (DD/DE),Realistic U23 (<24),Deni Dashaev,Start,eliteserien,21.0,11.4,1,3,3.13,59.4
-Full-Back / WB (DD/DE),Realistic U23 (<24),Mario García,Widzew Łódź,ekstraklasa,23.25,11.7,2,3,2.86,57.4
-Full-Back / WB (DD/DE),Realistic U23 (<24),Ivan Cvijanović,Gorica,croatian_hnl,23.23,10.4,1,1,2.48,69.7
-Full-Back / WB (DD/DE),Realistic U23 (<24),Adam Mayor,Hibernian,scottish_premiership,21.73,9.7,1,0,2.27,60.2
-Full-Back / WB (DD/DE),Realistic Exp (24+),Wiktor Długosz,Korona Kielce,ekstraklasa,26.5,13.1,0,7,4.22,77.2
-Full-Back / WB (DD/DE),Realistic Exp (24+),Enes Alic,St Johnstone,scottish_premiership,27.33,18.0,3,4,3.39,62.6
-Full-Back / WB (DD/DE),Realistic Exp (24+),Alex Telles,Botafogo–RJ,brasileirao,33.0,29.7,2,4,3.37,56.2
-Full-Back / WB (DD/DE),Realistic Exp (24+),Ryan Strain,Falkirk,scottish_premiership,29.75,11.0,0,5,3.32,72.1
-Full-Back / WB (DD/DE),Realistic Exp (24+),Lucas Esquivel,Athletico–PR,brasileirao,24.0,25.3,2,5,3.24,68.8
-Full-Back / WB (DD/DE),Stretch U23 Loan,Cuiabano,Vasco da Gama,brasileirao,22.0,22.7,2,3,2.55,85.8
-Full-Back / WB (DD/DE),Stretch U23 Loan,Givairo Read,Feyenoord,eredivisie,20.58,16.1,1,6,2.52,72.5
-Full-Back / WB (DD/DE),Stretch U23 Loan,Mateo Chávez,AZ Alkmaar,eredivisie,22.64,13.9,3,5,2.38,71.3
+sub_role,lp_prototype,track,Player,Squad,league,age_num,nineties,min_pct,G_PK,Ast,sub_role_score,subrole_sim,subrole_index
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic U23 (<24),James Ndjeungoue,Kortrijk,belgian_pro_league,23.75,10.3,64,1,0,1.3,86.1,69.4
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic U23 (<24),Yannick Bettkober,Grasshopper,swiss_super_league,21.79,13.2,73,1,0,1.64,77.1,68.6
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic U23 (<24),Ludvig Svanberg,Mjällby,allsvenskan,23.0,5.4,18,1,0,1.11,87.8,68.2
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic U23 (<24),Emmanuel Kakou,Cercle Brugge,belgian_pro_league,21.51,8.5,53,1,0,1.09,88.0,68.1
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic U23 (<24),Juan Ludueña,Unión,liga_argentina,22.0,29.7,63,2,1,0.95,90.4,67.7
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic U23 (<24),Yoni Gomis,Beveren,belgian_pro_league,21.27,8.8,55,1,0,1.18,84.4,67.3
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic U23 (<24),Santiago Daniele,Banfield,liga_argentina,20.0,14.3,30,1,1,2.0,65.5,66.8
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic U23 (<24),Kévin Pedro,Saint-Étienne,ligue2,20.86,14.5,97,2,0,1.55,74.8,66.5
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic U23 (<24),Adem Arous,Kasımpaşa,super_lig_turkey,22.46,11.0,69,2,1,0.67,93.3,66.1
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic U23 (<24),Rockson Yeboah,Göteborg,allsvenskan,21.0,13.3,44,2,1,0.72,92.2,66.1
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic U23 (<24),Julius Dirksen,Go Ahead Eagles,eredivisie,23.91,13.0,76,1,0,0.98,85.2,65.5
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic U23 (<24),Marko Zebić,Rudeš,croatian_hnl,19.98,8.8,49,1,0,0.97,85.1,65.3
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic U23 (<24),Kevin Jappert,Barracas Central,liga_argentina,21.0,16.3,34,1,1,1.77,65.7,64.4
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic U23 (<24),Cathal McCarthy,Kilmarnock,scottish_premiership,20.34,18.8,90,3,0,0.52,92.8,64.2
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic U23 (<24),Matteo Kitz,RZ Pellets WAC,austrian_bundesliga,19.95,11.1,69,2,0,0.39,95.0,63.9
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic Exp (24+),Alexander Hack,Zürich,swiss_super_league,33.32,8.5,47,1,1,3.46,61.1,80.5
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic Exp (24+),Marcus Mathisen,St Pauli,2_bundesliga,30.84,8.3,52,1,0,2.09,78.9,74.5
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic Exp (24+),Oscar Sanz,Sabadell,segunda_division,26.82,16.0,61,2,0,2.01,77.9,73.1
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic Exp (24+),Lindrit Kamberi,Zürich,swiss_super_league,27.24,17.0,94,2,0,1.74,79.0,70.7
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic Exp (24+),Fernando Alarcón,Instituto,liga_argentina,31.0,25.6,54,3,0,1.09,93.1,70.6
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic Exp (24+),Wilhelm Vorsager,Austria Wien,austrian_bundesliga,29.51,6.0,38,1,0,1.45,84.5,70.3
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic Exp (24+),Nico Carrera,Atlante,liga_mx,24.66,14.1,83,1,0,2.1,68.6,69.4
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic Exp (24+),Christian Pastina,Padova,serie_b,25.88,11.2,59,2,0,0.89,94.6,69.2
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic Exp (24+),Donovan Pines,Grazer AK,austrian_bundesliga,28.82,9.5,59,2,0,1.33,82.9,68.1
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic Exp (24+),Deyovaisio Zeefuik,Hertha BSC,2_bundesliga,28.81,9.6,60,3,1,1.32,82.7,67.9
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic Exp (24+),Rein Van Helden,Antwerp,belgian_pro_league,24.44,9.4,59,2,0,0.82,93.3,67.8
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic Exp (24+),Rubén Alves,Córdoba,segunda_division,32.32,16.1,61,2,0,0.96,89.7,67.5
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic Exp (24+),Germán Conti,Gimnasia–LP,liga_argentina,31.0,11.7,25,2,0,0.75,93.8,67.3
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic Exp (24+),Jacopo Gelli,Cesena,serie_b,25.64,16.3,86,2,0,0.78,93.2,67.3
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Realistic Exp (24+),John Donald,Mallorca,segunda_division,26.34,6.2,24,1,0,0.75,93.6,67.2
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Viable U23 Loan (<=45% min),Štěpán Chaloupek,Slavia Prague,czech_first_league,23.82,6.9,38,2,1,2.15,82.0,76.7
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Viable U23 Loan (<=45% min),Facundo Herrera,Boca Juniors,liga_argentina,19.0,5.8,12,1,0,1.39,88.2,71.5
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Viable U23 Loan (<=45% min),Caumenan N'Guessan,Slavia Prague,czech_first_league,23.33,7.3,41,2,1,1.31,82.7,67.8
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Viable U23 Loan (<=45% min),Iván Román,Atlético Mineiro,brasileirao,19.0,4.9,7,1,0,0.3,95.1,63.0
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Viable U23 Loan (<=45% min),Gustavo Martins Santos,Grêmio,brasileirao,23.0,23.8,33,4,2,0.16,95.4,61.6
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Viable U23 Loan (<=45% min),Lautaro Rivero,River Plate,liga_argentina,22.0,17.6,37,2,0,0.56,81.0,58.8
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Viable U23 Loan (<=45% min),Nohim Chibani,Union SG,belgian_pro_league,23.24,4.8,30,0,0,1.86,51.9,58.4
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Viable U23 Loan (<=45% min),Leandro Morgalla,RB Salzburg,austrian_bundesliga,22.3,5.6,35,1,0,-0.09,92.7,57.5
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Viable U23 Loan (<=45% min),Mikuláš Konečný,Slavia Prague,czech_first_league,20.58,7.1,39,1,0,0.19,86.3,57.4
+Center-Back (DC),Jan Bednarek · Jakub Kiwior,Viable U23 Loan (<=45% min),Gonzalo Escudero,Racing Club,liga_argentina,18.0,9.0,19,1,0,0.2,83.4,56.0
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic U23 (<24),Mateo Del Blanco,Unión,liga_argentina,22.0,15.5,33,2,1,3.96,82.4,88.6
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic U23 (<24),Deni Dashaev,Start,eliteserien,21.0,11.4,38,1,3,3.16,89.3,85.2
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic U23 (<24),Mario García,Widzew Łódź,ekstraklasa,23.25,11.7,65,2,3,2.89,87.8,82.1
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic U23 (<24),Alexander Warneryd,Tromsø,eliteserien,20.0,24.4,81,5,5,1.97,97.7,79.2
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic U23 (<24),Tom Strannegard,Start,eliteserien,23.0,16.8,56,2,3,2.28,89.3,77.6
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic U23 (<24),Dago Ourega,Westerlo,belgian_pro_league,22.24,8.3,52,1,1,1.6,94.6,74.4
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic U23 (<24),Jason Van Duiven,Lommel,belgian_pro_league,21.85,15.5,97,1,3,2.14,83.3,73.4
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic U23 (<24),Ruben Dantas Fernandes,Luzern,swiss_super_league,23.62,14.3,79,3,1,1.61,90.6,72.5
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic U23 (<24),Esteban Mouton,Stade Laval,ligue2,23.31,13.5,90,1,3,1.81,86.2,72.1
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic U23 (<24),Selmin Hodza,Zürich,swiss_super_league,23.61,8.5,47,1,3,2.07,81.8,72.1
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic U23 (<24),Jordi Altena,Hearts,scottish_premiership,23.08,18.5,88,1,2,1.71,87.3,71.7
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic U23 (<24),Ivan Cvijanović,Gorica,croatian_hnl,23.23,10.4,58,1,1,2.51,72.9,71.4
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic U23 (<24),Corentin Issanchou,Rodez AF,ligue2,21.55,5.3,35,2,0,1.72,85.6,71.0
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic U23 (<24),Kevin Ciubotaru,Dundee United,scottish_premiership,22.91,15.3,73,1,2,1.53,87.1,70.1
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic U23 (<24),Matej Riznič,Teplice,czech_first_league,22.58,15.4,86,1,1,1.88,80.5,69.8
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic Exp (24+),Wiktor Długosz,Korona Kielce,ekstraklasa,26.5,13.1,73,0,7,4.26,80.1,90.0
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic Exp (24+),Enes Alic,St Johnstone,scottish_premiership,27.33,18.0,86,3,4,3.42,94.0,89.8
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic Exp (24+),Lucas Esquivel,Athletico–PR,brasileirao,24.0,25.3,35,2,5,3.27,87.9,85.4
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic Exp (24+),Joachim Soltvedt,Brann,eliteserien,30.0,25.0,83,3,7,3.22,84.9,83.5
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic Exp (24+),Matheusinho,Vitória,brasileirao,27.5,35.1,49,3,7,2.35,97.3,82.2
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic Exp (24+),Fabio Fehr,Thun,swiss_super_league,26.96,13.0,72,2,3,3.09,84.4,82.1
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic Exp (24+),Ryan Strain,Falkirk,scottish_premiership,29.75,11.0,52,0,5,3.36,79.7,82.1
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic Exp (24+),Noah Fatar,US Boulogne,ligue2,24.88,8.6,57,1,1,2.71,85.8,79.6
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic Exp (24+),Alex Telles,Botafogo–RJ,brasileirao,33.0,29.7,41,2,4,3.41,73.1,79.2
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic Exp (24+),Ryan Mahuta,Pardubice,czech_first_league,24.49,9.3,52,1,3,2.11,95.3,79.2
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic Exp (24+),Luciano Gómez,Ind. Rivadavia,liga_argentina,29.0,10.4,22,1,3,2.3,91.9,79.1
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic Exp (24+),Thibo Baeten,Go Ahead Eagles,eredivisie,24.58,8.1,48,0,0,3.2,74.4,78.1
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic Exp (24+),Alberto Dadie,Burgos,segunda_division,24.45,16.3,62,2,2,1.98,94.5,77.7
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic Exp (24+),Philipp Pomer,Ried,austrian_bundesliga,29.39,9.5,59,3,3,2.26,88.6,77.1
+Full-Back / WB (DD/DE),Maxi Araújo,Realistic Exp (24+),Mariano Bracamonte,Dep. Riestra,liga_argentina,26.0,18.2,38,1,2,2.53,82.4,76.3
+Full-Back / WB (DD/DE),Maxi Araújo,Viable U23 Loan (<=45% min),Cuiabano,Vasco da Gama,brasileirao,22.0,22.7,31,2,3,2.57,82.7,76.8
+Full-Back / WB (DD/DE),Maxi Araújo,Viable U23 Loan (<=45% min),Kauã Moraes,Cruzeiro,brasileirao,19.0,6.4,9,2,1,1.75,89.8,73.3
+Full-Back / WB (DD/DE),Maxi Araújo,Viable U23 Loan (<=45% min),Agustín Giay,Palmeiras,brasileirao,22.0,21.3,30,3,1,1.7,83.7,69.9
+Full-Back / WB (DD/DE),Maxi Araújo,Viable U23 Loan (<=45% min),Diego Caito,Grêmio,brasileirao,21.0,9.7,13,1,0,1.54,84.1,68.7
+Full-Back / WB (DD/DE),Maxi Araújo,Viable U23 Loan (<=45% min),Ryan Augusto,RB Bragantino,brasileirao,18.0,11.2,16,0,0,2.22,65.8,65.4
+Full-Back / WB (DD/DE),Maxi Araújo,Viable U23 Loan (<=45% min),Emran Soglo,Sturm Graz,austrian_bundesliga,21.48,5.6,35,0,1,2.22,64.1,64.5
+Full-Back / WB (DD/DE),Maxi Araújo,Viable U23 Loan (<=45% min),Ignacio Rodríguez,Racing Club,liga_argentina,23.0,14.3,30,1,0,1.58,72.0,63.0
+Full-Back / WB (DD/DE),Maxi Araújo,Viable U23 Loan (<=45% min),Kaiki Bruno,Cruzeiro,brasileirao,22.0,15.7,22,0,2,0.88,76.1,59.0
+Full-Back / WB (DD/DE),Maxi Araújo,Viable U23 Loan (<=45% min),Kassoum Ouattara,Beşiktaş,super_lig_turkey,22.22,4.9,31,0,1,1.26,68.5,58.5
+Full-Back / WB (DD/DE),Maxi Araújo,Viable U23 Loan (<=45% min),Rogelio González,Cruz Azul,liga_mx,21.9,4.3,25,1,0,0.56,76.7,56.6

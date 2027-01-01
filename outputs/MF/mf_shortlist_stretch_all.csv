@@ -1,9 +1,26 @@
-Player,Squad,league,sub_role,age_num,nineties,G_PK,Ast,role_score,similarity,recruitment_index
-Jorge Carrascal,Flamengo,brasileirao,Box-to-Box (#8 / MC),27.0,18.7,7,9,1.91,97.3,89.2
-Sven Mijnans,PSV,eredivisie,Box-to-Box (#8 / MC),26.82,8.6,10,4,2.04,89.9,87.6
-Helinho,Toluca,liga_mx,Playmaker / Wide (#10),26.69,10.5,3,8,1.75,93.1,85.3
-Claudio Echeverri,Benfica,liga_portugal,Playmaker / Wide (#10),21.0,5.5,3,4,1.66,92.1,83.7
-Oğuz Aydın,Fenerbahçe,super_lig_turkey,Box-to-Box (#8 / MC),26.18,11.6,4,6,1.4,99.3,83.5
-Samuel Lino,Flamengo,brasileirao,Box-to-Box (#8 / MC),26.0,28.5,14,9,1.71,90.3,83.5
-Gabriel Sara,Galatasaray,super_lig_turkey,Box-to-Box (#8 / MC),27.52,11.9,3,7,1.53,93.1,82.4
-Andrija Živković,PAOK,super_league_greece,Playmaker / Wide (#10),30.48,13.6,6,6,1.32,98.7,82.3
+Player,Squad,league,sub_role,age_num,nineties,min_pct,G_PK,Ast,role_score,similarity,recruitment_index
+Jorge Carrascal,Flamengo,brasileirao,Box-to-Box (#8 / MC),27.0,18.7,26,7,9,1.93,97.3,89.1
+Claudio Echeverri,Benfica,liga_portugal,Creative / Wide (#10),21.0,5.5,34,3,4,1.68,92.0,83.6
+Samuel Lino,Flamengo,brasileirao,Box-to-Box (#8 / MC),26.0,28.5,40,14,9,1.72,90.2,83.4
+Andres Montaño,Cruz Azul,liga_mx,Box-to-Box (#8 / MC),24.61,6.2,36,2,5,1.49,90.5,80.5
+Brian Rodríguez,América,liga_mx,Creative / Wide (#10),26.62,8.1,48,5,3,1.42,90.6,79.7
+Esmir Bajraktarevic,PSV,eredivisie,Creative / Wide (#10),21.81,7.6,45,1,5,1.19,87.5,75.3
+Milan Vukotić,Partizan,serbian_superliga,Box-to-Box (#8 / MC),24.24,9.1,42,4,3,1.1,89.4,75.1
+Jesper Lindstrøm,RB Salzburg,austrian_bundesliga,Creative / Wide (#10),26.84,5.1,32,2,2,0.75,97.5,74.3
+Matheus Pereira,Cruzeiro,brasileirao,Creative / Wide (#10),29.0,31.9,44,11,7,1.36,79.7,74.0
+Sem Steijn,Feyenoord,eredivisie,Creative / Wide (#10),25.12,4.1,24,3,1,1.06,87.1,73.5
+Keny Arroyo,Cruzeiro,brasileirao,Creative / Wide (#10),19.0,19.6,27,4,7,1.03,87.0,73.1
+Neymar,Santos,brasileirao,Box-to-Box (#8 / MC),33.0,17.7,25,5,4,1.52,72.4,72.8
+Adam Huram,Hajduk Split,croatian_hnl,Box-to-Box (#8 / MC),17.81,6.0,33,2,3,0.76,93.6,72.7
+Mamadou Diakhon,Club Brugge,belgian_pro_league,Box-to-Box (#8 / MC),21.28,4.9,31,1,2,1.21,80.9,72.6
+Kerem Aktürkoğlu,Fenerbahçe,super_lig_turkey,Creative / Wide (#10),28.2,7.4,46,1,5,1.09,83.6,72.4
+Benjamín Rollheiser,Santos,brasileirao,Creative / Wide (#10),25.0,11.5,16,3,3,0.68,95.1,72.3
+Kostas Fortounis,Olympiacos,super_league_greece,Creative / Wide (#10),34.21,7.5,50,2,2,1.05,83.1,71.6
+Daniel Rodriguez,Dinamo Zagreb,croatian_hnl,Creative / Wide (#10),21.4,5.5,31,2,3,0.73,91.6,71.4
+Mislav Oršić,Dinamo Zagreb,croatian_hnl,Creative / Wide (#10),34.01,4.0,22,1,3,0.84,88.5,71.3
+Miguel Terceros,Santos,brasileirao,Box-to-Box (#8 / MC),21.0,5.4,7,1,2,0.67,91.8,70.7
+Kaio César,Corinthians,brasileirao,Box-to-Box (#8 / MC),21.0,18.4,26,9,2,1.25,74.6,70.3
+Rodrigo Garro,Corinthians,brasileirao,Creative / Wide (#10),28.0,25.8,36,3,8,1.21,75.4,70.1
+Håkon Evjen,Bodø/Glimt,eliteserien,Box-to-Box (#8 / MC),25.0,8.3,28,4,2,0.78,86.3,69.6
+Gonzalo Plata,Flamengo,brasileirao,Box-to-Box (#8 / MC),25.0,13.2,18,4,3,0.92,82.1,69.6
+Jhon Arias,Palmeiras,brasileirao,Box-to-Box (#8 / MC),28.0,22.8,32,7,4,0.76,86.6,69.5

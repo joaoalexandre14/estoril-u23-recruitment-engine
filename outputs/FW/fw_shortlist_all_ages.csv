@@ -1,9 +1,26 @@
-Player,Squad,league,sub_role,age_num,nineties,G_PK,Ast,role_score,similarity,recruitment_index
-Gift Orban,Amedspor,super_lig_turkey,Striker (#9 / PL),24.46,14.2,15,4,1.92,93.6,87.7
-Daniele Montevago,Modena,serie_b,Striker (#9 / PL),23.79,5.5,7,1,1.55,95.2,83.7
-Samed Baždar,Sint-Truiden,belgian_pro_league,Striker (#9 / PL),22.92,9.2,8,2,1.43,93.2,81.4
-Brynjólfur Willumsson,Groningen,eredivisie,Striker (#9 / PL),26.39,15.1,12,1,1.4,93.5,81.1
-Robbie Ure,Sirius,allsvenskan,Striker (#9 / PL),21.0,14.9,15,2,1.63,86.2,80.8
-Ercan Kara,Rapid Wien,austrian_bundesliga,Striker (#9 / PL),30.99,12.2,10,2,1.26,91.7,78.5
-Tahiel Jiménez,Santos Laguna,liga_mx,Striker (#9 / PL),20.94,5.2,6,0,1.19,90.0,76.8
-José Romero,Tigre,liga_argentina,Striker (#9 / PL),22.0,8.8,7,2,1.2,89.4,76.7
+Player,Squad,league,sub_role,age_num,nineties,min_pct,G_PK,Ast,role_score,similarity,recruitment_index
+Gift Orban,Amedspor,super_lig_turkey,Striker / Inside Fwd (#9 / PL),24.46,14.2,89,15,4,1.95,96.8,89.2
+Daniele Montevago,Modena,serie_b,Striker / Inside Fwd (#9 / PL),23.79,5.5,29,7,1,1.57,97.8,84.9
+Samed Baždar,Sint-Truiden,belgian_pro_league,Striker / Inside Fwd (#9 / PL),22.92,9.2,57,8,2,1.46,98.9,84.0
+Brynjólfur Willumsson,Groningen,eredivisie,Striker / Inside Fwd (#9 / PL),26.39,15.1,89,12,1,1.43,94.6,81.7
+José Romero,Tigre,liga_argentina,Striker / Inside Fwd (#9 / PL),22.0,8.8,19,7,2,1.22,97.5,80.3
+Ercan Kara,Rapid Wien,austrian_bundesliga,Striker / Inside Fwd (#9 / PL),30.99,12.2,76,10,2,1.28,94.3,79.7
+Robbie Ure,Sirius,allsvenskan,Striker / Inside Fwd (#9 / PL),21.0,14.9,50,15,2,1.66,82.8,79.3
+Daniel Mosquera,Hellas Verona,serie_b,Striker / Inside Fwd (#9 / PL),27.2,12.0,63,12,0,1.19,92.8,77.9
+Milan Zonneveld,Sparta R.,eredivisie,Striker / Inside Fwd (#9 / PL),23.23,12.7,75,8,2,0.92,98.6,77.0
+Samuel Adeniran,LASK,austrian_bundesliga,Striker / Inside Fwd (#9 / PL),28.25,6.6,41,5,3,1.12,92.6,76.9
+Tahiel Jiménez,Santos Laguna,liga_mx,Striker / Inside Fwd (#9 / PL),20.94,5.2,31,6,0,1.21,90.1,76.8
+Peter Christiansen,Viking,eliteserien,Striker / Inside Fwd (#9 / PL),26.0,27.5,92,19,7,0.98,96.4,76.7
+Paulos Abraham,Hammarby,allsvenskan,Striker / Inside Fwd (#9 / PL),23.0,26.4,88,18,6,0.98,96.4,76.7
+Rilind Nivokazi,Sion,swiss_super_league,Striker / Inside Fwd (#9 / PL),26.93,9.4,52,9,0,1.1,92.2,76.4
+Percan,Córdoba,segunda_division,Striker / Inside Fwd (#9 / PL),25.13,14.9,57,10,4,0.95,96.1,76.3
+Marcus Reed,Aalesund,eliteserien,Striker / Inside Fwd (#9 / PL),17.0,13.5,45,11,4,1.04,93.4,76.2
+Marco Hoffmann,Hartberg,austrian_bundesliga,Striker / Inside Fwd (#9 / PL),23.15,14.8,92,12,1,0.98,94.3,75.8
+Alexander Lind,Nordsjælland,danish_superliga,Mobile / Creative Winger,24.52,11.5,68,8,5,1.28,85.6,75.7
+Mohamed Lamine Diaby,Raków,ekstraklasa,Striker / Inside Fwd (#9 / PL),25.95,5.6,31,5,1,1.04,92.1,75.6
+Srđan Hrstić,Rheindorf Altach,austrian_bundesliga,Striker / Inside Fwd (#9 / PL),23.46,5.2,32,4,1,0.73,97.9,74.2
+Dawid Kurminowski,Kalamata,super_league_greece,Striker / Inside Fwd (#9 / PL),27.85,6.8,45,7,0,1.08,87.2,73.9
+Sebastian Grønning,Hertha BSC,2_bundesliga,Striker / Inside Fwd (#9 / PL),29.91,11.2,70,8,2,0.87,92.9,73.8
+Adrian Baquerin,Valladolid,segunda_division,Striker / Inside Fwd (#9 / PL),19.83,12.2,46,10,1,1.25,81.5,73.4
+Artem Stepanov,Utrecht,eredivisie,Striker / Inside Fwd (#9 / PL),19.39,9.0,53,7,0,1.06,86.3,73.3
+Federico Bonazzoli,Cremonese,serie_b,Striker / Inside Fwd (#9 / PL),29.62,11.9,63,8,2,0.85,91.4,72.9

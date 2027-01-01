@@ -1,9 +1,26 @@
-Player,Squad,league,sub_role,age_num,nineties,G_PK,Ast,role_score,similarity,recruitment_index
-Bo Hegland,Djurgården,allsvenskan,Playmaker / Wide (#10),21.0,27.8,11,17,1.35,96.9,81.8
-Victor Lind,Hammarby,allsvenskan,Box-to-Box (#8 / MC),22.0,26.3,9,13,1.38,94.2,81.0
-Yusuf Demir,Rapid Wien,austrian_bundesliga,Box-to-Box (#8 / MC),23.58,15.0,4,6,1.67,84.7,80.4
-Irakli Yegoian,Excelsior,eredivisie,Box-to-Box (#8 / MC),22.79,15.5,3,7,1.22,95.1,79.3
-Thom van Bergen,Groningen,eredivisie,Box-to-Box (#8 / MC),22.99,16.8,12,5,1.58,81.9,78.0
-Sondre Ørjasæter,Twente,eredivisie,Playmaker / Wide (#10),23.09,11.7,3,9,1.3,88.1,77.3
-Dylan Aquino,Lanús,liga_argentina,Box-to-Box (#8 / MC),20.0,9.2,6,2,1.2,88.7,76.3
-Tiago Andrade,Moreirense,liga_portugal,Box-to-Box (#8 / MC),21.2,9.1,3,3,1.52,77.2,75.1
+Player,Squad,league,sub_role,age_num,nineties,min_pct,G_PK,Ast,role_score,similarity,recruitment_index
+Bo Hegland,Djurgården,allsvenskan,Creative / Wide (#10),21.0,27.8,93,11,17,1.36,96.8,81.7
+Victor Lind,Hammarby,allsvenskan,Box-to-Box (#8 / MC),22.0,26.3,88,9,13,1.4,94.2,81.0
+Yusuf Demir,Rapid Wien,austrian_bundesliga,Box-to-Box (#8 / MC),23.58,15.0,94,4,6,1.68,84.7,80.4
+Irakli Yegoian,Excelsior,eredivisie,Box-to-Box (#8 / MC),22.79,15.5,91,3,7,1.23,95.1,79.3
+Thom van Bergen,Groningen,eredivisie,Box-to-Box (#8 / MC),22.99,16.8,99,12,5,1.59,81.8,77.9
+Sondre Ørjasæter,Twente,eredivisie,Creative / Wide (#10),23.09,11.7,69,3,9,1.31,88.0,77.1
+Dylan Aquino,Lanús,liga_argentina,Box-to-Box (#8 / MC),20.0,9.2,19,6,2,1.21,88.7,76.2
+João Cruz,Athletico–PR,brasileirao,Creative / Wide (#10),19.0,15.8,22,2,7,1.1,89.6,75.2
+Tiago Andrade,Moreirense,liga_portugal,Box-to-Box (#8 / MC),21.2,9.1,57,3,3,1.53,77.2,75.0
+Jakob Breum,Saint-Étienne,ligue2,Creative / Wide (#10),23.12,11.0,73,3,6,0.93,93.6,74.8
+Daouda Weidmann,Twente,eredivisie,Box-to-Box (#8 / MC),23.66,12.1,71,5,2,1.09,88.3,74.4
+Nicolas Schelotto,Gimnasia–LP,liga_argentina,Box-to-Box (#8 / MC),19.0,16.6,35,3,4,1.09,86.6,73.7
+Rafik el Arguioui,Cambuur,eredivisie,Creative / Wide (#10),21.42,16.3,96,8,4,0.92,90.8,73.5
+Oskar Spiten-Nysæter,Molde,eliteserien,Creative / Wide (#10),18.0,11.8,39,8,3,1.03,88.0,73.5
+Mads Hansen,Brommapojkarna,allsvenskan,Creative / Wide (#10),23.0,25.2,84,8,7,0.67,97.3,73.1
+Souleymane Keita,USL Dunkerque,ligue2,Creative / Wide (#10),21.02,8.2,55,4,5,0.98,87.3,72.6
+Paul Hennrich,Heidenheim,2_bundesliga,Creative / Wide (#10),21.82,8.7,54,2,5,0.82,91.4,72.4
+Víctor Fernández,Valladolid,segunda_division,Box-to-Box (#8 / MC),19.15,12.9,49,2,7,1.15,81.5,72.2
+David Zalazar,Banfield,liga_argentina,Creative / Wide (#10),23.0,16.3,34,2,5,1.12,81.4,71.7
+Isaac Babadi,Sparta R.,eredivisie,Creative / Wide (#10),21.74,7.7,45,2,3,0.68,93.4,71.5
+Yaser Asprilla,Girona,segunda_division,Creative / Wide (#10),23.12,10.0,38,6,2,0.79,89.3,71.1
+Antonio Cordero,Cádiz,segunda_division,Creative / Wide (#10),20.13,16.3,62,5,5,0.67,92.6,71.0
+Levi Smans,Heerenveen,eredivisie,Creative / Wide (#10),22.77,10.5,62,1,6,1.06,80.6,70.6
+Ilyes Hamache,Cambuur,eredivisie,Creative / Wide (#10),23.89,14.2,84,7,4,0.84,85.6,70.0
+David van der Werff,Groningen,eredivisie,Creative / Wide (#10),22.34,11.0,65,2,3,0.63,89.8,69.3

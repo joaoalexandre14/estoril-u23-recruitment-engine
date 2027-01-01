@@ -1,9 +1,26 @@
-Player,Squad,league,sub_role,age_num,nineties,G_PK,Ast,role_score,similarity,recruitment_index
-Demián Domínguez,Defensa,liga_argentina,Center-Back (DC),20.0,6.0,0,0,1.63,93.0,88.1
-Alcides Benítez,Belgrano,liga_argentina,Center-Back (DC),23.0,17.8,1,0,1.41,93.7,85.5
-Noah Tolf,Göteborg,allsvenskan,Full-Back / WB (DD/DE),20.0,19.3,1,2,1.78,81.8,85.1
-Álex Lizancos,Burgos,segunda_division,Center-Back (DC),23.3,10.1,0,0,1.43,91.3,84.6
-Jerónimo Russo,Newell's,liga_argentina,Full-Back / WB (DD/DE),20.0,18.2,1,2,1.59,84.0,83.5
-Kristijan Cabrajic,Lokomotiva,croatian_hnl,Center-Back (DC),22.56,10.8,0,0,1.16,95.6,82.9
-Zakaria Ariss,Rizespor,super_lig_turkey,Center-Back (DC),22.54,13.9,0,0,1.46,85.8,82.6
-Jason Van Duiven,Lommel,belgian_pro_league,Full-Back / WB (DD/DE),21.85,15.5,1,3,1.83,73.0,81.8
+Player,Squad,league,sub_role,age_num,nineties,min_pct,G_PK,Ast,role_score,similarity,recruitment_index
+Petar Sukacev,Vojvodina,serbian_superliga,Full-Back / WB (DD/DE),21.35,16.0,73,3,1,1.33,65.9,71.8
+Alexandro Maidana,Talleres–C,liga_argentina,Full-Back / WB (DD/DE),20.0,13.1,28,4,0,0.61,86.3,71.3
+Neil Glossoa,Artis Brno,czech_first_league,Full-Back / WB (DD/DE),22.31,13.4,74,2,4,1.5,59.5,71.1
+Max Scholze,Estrela,liga_portugal,Center-Back (DC),21.67,9.5,59,1,1,1.17,66.9,70.1
+Kévin Pedro,Saint-Étienne,ligue2,Center-Back (DC),20.86,14.5,97,2,0,0.9,74.8,70.0
+Lushendry Martes,Sparta R.,eredivisie,Center-Back (DC),18.66,13.2,78,2,0,0.76,77.6,69.4
+Valentín Pezzolesi,Las Palmas,segunda_division,Full-Back / WB (DD/DE),19.71,16.9,64,3,2,1.32,59.9,68.9
+Ruben Dantas Fernandes,Luzern,swiss_super_league,Full-Back / WB (DD/DE),23.62,14.3,79,3,1,1.06,66.6,68.5
+James Ndjeungoue,Kortrijk,belgian_pro_league,Center-Back (DC),23.75,10.3,64,1,0,0.38,86.1,68.2
+Adem Arous,Kasımpaşa,super_lig_turkey,Center-Back (DC),22.46,11.0,69,2,1,0.14,93.3,68.2
+Emmanuel Kakou,Cercle Brugge,belgian_pro_league,Center-Back (DC),21.51,8.5,53,1,0,0.31,88.0,68.1
+Rockson Yeboah,Göteborg,allsvenskan,Center-Back (DC),21.0,13.3,44,2,1,0.17,92.2,68.0
+Ludvig Svanberg,Mjällby,allsvenskan,Center-Back (DC),23.0,5.4,18,1,0,0.3,87.8,67.8
+Théo Magnin,Red Star,ligue2,Center-Back (DC),23.4,11.4,76,1,2,1.6,49.2,67.8
+Morgan Costarelli,Cambuur,eredivisie,Full-Back / WB (DD/DE),21.68,14.3,84,2,3,0.97,67.5,67.7
+Selmin Hodza,Zürich,swiss_super_league,Full-Back / WB (DD/DE),23.61,8.5,47,1,3,1.42,53.0,67.1
+Fabian Rossdorfer,Ried,austrian_bundesliga,Center-Back (DC),21.15,8.1,51,1,2,1.01,64.8,67.0
+Santiago Daniele,Banfield,liga_argentina,Center-Back (DC),20.0,14.3,30,1,1,0.97,65.5,66.8
+Nehemiah Fernandez,Nancy,ligue2,Center-Back (DC),22.06,13.7,91,3,0,0.3,85.0,66.6
+Mateo Del Blanco,Unión,liga_argentina,Full-Back / WB (DD/DE),22.0,15.5,33,2,1,1.68,43.5,66.3
+Ousmane Toure,Start,eliteserien,Full-Back / WB (DD/DE),22.0,18.9,63,3,0,0.47,79.1,66.2
+Yoni Gomis,Beveren,belgian_pro_league,Center-Back (DC),21.27,8.8,55,1,0,0.28,84.4,66.0
+Matteo Kitz,RZ Pellets WAC,austrian_bundesliga,Center-Back (DC),19.95,11.1,69,2,0,-0.08,95.0,66.0
+Thiago Silvero,Vélez Sarsfield,liga_argentina,Center-Back (DC),19.0,17.3,36,2,1,0.6,74.9,66.0
+Kevin Jappert,Barracas Central,liga_argentina,Center-Back (DC),21.0,16.3,34,1,1,0.9,65.7,65.9

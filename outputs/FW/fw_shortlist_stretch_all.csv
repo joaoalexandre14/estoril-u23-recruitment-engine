@@ -1,9 +1,26 @@
-Player,Squad,league,sub_role,age_num,nineties,G_PK,Ast,role_score,similarity,recruitment_index
-Victor Osimhen,Galatasaray,super_lig_turkey,Striker (#9 / PL),28.01,6.1,8,3,2.65,79.7,90.9
-Vangelis Pavlidis,Benfica,liga_portugal,Striker (#9 / PL),28.11,14.6,13,5,2.04,94.9,90.0
-Dušan Vlahović,Beşiktaş,super_lig_turkey,Striker (#9 / PL),26.93,12.3,13,1,1.78,93.0,85.8
-Samuel Essende,Young Boys,swiss_super_league,Striker (#9 / PL),28.94,17.3,18,3,1.89,88.1,85.0
-Oumar Diakité,Sturm Graz,austrian_bundesliga,Striker (#9 / PL),23.03,8.4,10,0,1.53,92.6,82.3
-Andreas Helmersen,Bodø/Glimt,eliteserien,Striker (#9 / PL),27.0,13.1,15,4,1.68,87.8,82.2
-Camilo Durán,Celtic,scottish_premiership,Striker (#9 / PL),24.89,16.0,13,6,1.55,89.8,81.3
-Mohamed Salah,Trabzonspor,super_lig_turkey,Winger / Creator (EE/ED/SA),34.55,14.6,10,4,1.47,91.8,81.2
+Player,Squad,league,sub_role,age_num,nineties,min_pct,G_PK,Ast,role_score,similarity,recruitment_index
+Victor Osimhen,Galatasaray,super_lig_turkey,Striker / Inside Fwd (#9 / PL),28.01,6.1,38,8,3,2.68,90.0,95.5
+Borja Sainz,Porto,liga_portugal,Striker / Inside Fwd (#9 / PL),25.92,6.9,43,9,2,2.57,92.6,95.3
+Oh Hyeon-gyu,Beşiktaş,super_lig_turkey,Striker / Inside Fwd (#9 / PL),25.72,4.1,26,5,2,1.82,97.6,88.0
+Andreas Helmersen,Bodø/Glimt,eliteserien,Striker / Inside Fwd (#9 / PL),27.0,13.1,44,15,4,1.72,97.7,86.7
+Adriano Bertaccini,Anderlecht,belgian_pro_league,Striker / Inside Fwd (#9 / PL),26.39,4.3,27,4,2,1.35,95.9,81.2
+Franculino Djú,Trabzonspor,super_lig_turkey,Striker / Inside Fwd (#9 / PL),22.51,4.7,29,4,2,1.29,90.9,78.2
+Fotis Ioannidis,Sporting CP,liga_portugal,Striker / Inside Fwd (#9 / PL),26.98,4.0,25,3,2,1.27,90.8,78.0
+Miguel Borja,América,liga_mx,Striker / Inside Fwd (#9 / PL),33.93,4.8,28,6,0,1.16,91.1,76.7
+Pedro,Flamengo,brasileirao,Striker / Inside Fwd (#9 / PL),28.0,33.4,46,20,6,1.05,93.9,76.6
+Enner Valencia,Boca Juniors,liga_argentina,Striker / Inside Fwd (#9 / PL),36.0,4.0,8,3,2,1.03,89.9,74.5
+Carlos Martín,Hajduk Split,croatian_hnl,Striker / Inside Fwd (#9 / PL),24.7,3.9,22,4,1,0.97,91.2,74.4
+John Kennedy,Fluminense,brasileirao,Striker / Inside Fwd (#9 / PL),23.0,12.5,17,9,1,1.16,85.9,74.3
+Marius Mouandilmadji,Olympiacos,super_league_greece,Striker / Inside Fwd (#9 / PL),28.94,5.0,33,4,2,0.86,92.5,73.5
+Zini,AEK Athens,super_league_greece,Striker / Inside Fwd (#9 / PL),24.5,6.7,45,5,1,1.05,86.3,73.1
+Bamba Dieng,Red Star,serbian_superliga,Striker / Inside Fwd (#9 / PL),26.78,4.9,22,5,0,0.98,86.2,72.2
+Tawfik Bentayeb,Anderlecht,belgian_pro_league,Striker / Inside Fwd (#9 / PL),24.96,4.6,29,3,1,0.8,90.3,71.8
+Aaron Bibout,Genk,belgian_pro_league,Striker / Inside Fwd (#9 / PL),22.33,5.0,31,4,0,0.78,89.0,70.8
+Gabriel Barbosa,Santos,brasileirao,Striker / Inside Fwd (#9 / PL),29.0,26.0,36,14,5,0.74,88.8,70.3
+Kasper Waarst Høgh,Bodø/Glimt,eliteserien,Striker / Inside Fwd (#9 / PL),25.0,10.3,34,6,4,0.7,88.2,69.5
+Raul Florucz,Union SG,belgian_pro_league,Striker / Inside Fwd (#9 / PL),25.56,7.7,48,6,0,0.97,80.2,69.3
+Mamadou Kaly Sene,Young Boys,swiss_super_league,Mobile / Creative Winger,25.6,4.9,27,3,4,1.04,76.7,68.6
+Marko Arnautović,Red Star,serbian_superliga,Striker / Inside Fwd (#9 / PL),37.7,5.4,25,4,1,0.58,87.3,67.6
+Kaio Jorge,Cruzeiro,brasileirao,Striker / Inside Fwd (#9 / PL),24.0,26.6,37,12,3,0.46,90.4,67.5
+Aleksandar Katai,Red Star,serbian_superliga,Mobile / Creative Winger,35.9,6.6,30,3,4,0.92,74.8,66.2
+Kasper Dolberg,Ajax,eredivisie,Mobile / Creative Winger,29.24,3.6,21,2,3,0.92,74.7,66.2
